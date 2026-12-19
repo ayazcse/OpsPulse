@@ -65,7 +65,7 @@ def load_data():
     priorities = pd.read_csv(DATA/"dim_priority.csv")
     teams = pd.read_csv(DATA/"dim_team.csv")
     employees = pd.read_csv(DATA/"dim_employee.csv", usecols=["employee_id","full_name","team_id","designation","is_active"])
-    tickets["created_ts"] = pd.to_datetime(tickets["created_ts"], errors="coerce")
+    # Normalize CSV boolean-like SLA values so aggregations and charts remain numeric.\n    sla_values = tickets["sla_breached"].astype("string").str.strip().str.lower()\n    tickets["sla_breached"] = sla_values.map({"true": 1.0, "false": 0.0, "1": 1.0, "0": 0.0})\n    tickets["created_ts"] = pd.to_datetime(tickets["created_ts"], errors="coerce")
     tickets["resolved_ts"] = pd.to_datetime(tickets["resolved_ts"], errors="coerce")
     tickets["resolution_hours"] = (tickets["resolved_ts"]-tickets["created_ts"]).dt.total_seconds()/3600
     tickets = tickets.merge(cats[["category_id","category_name"]],on="category_id",how="left")

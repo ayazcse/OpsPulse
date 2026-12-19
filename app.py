@@ -65,9 +65,23 @@ def load_data():
     priorities = pd.read_csv(DATA/"dim_priority.csv")
     teams = pd.read_csv(DATA/"dim_team.csv")
     employees = pd.read_csv(DATA/"dim_employee.csv", usecols=["employee_id","full_name","team_id","designation","is_active"])
-    # Normalize CSV boolean-like SLA values so aggregations and charts remain numeric.\n    sla_values = tickets["sla_breached"].astype("string").str.strip().str.lower()\n    tickets["sla_breached"] = sla_values.map({"true": 1.0, "false": 0.0, "1": 1.0, "0": 0.0})\n    tickets["created_ts"] = pd.to_datetime(tickets["created_ts"], errors="coerce")
-    tickets["resolved_ts"] = pd.to_datetime(tickets["resolved_ts"], errors="coerce")
-    tickets["resolution_hours"] = (tickets["resolved_ts"]-tickets["created_ts"]).dt.total_seconds()/3600
+
+    # Normalize mixed CSV date values before doing timestamp arithmetic.
+    # utc=True also handles mixed timezone offsets consistently.
+    tickets["created_ts"] = pd.to_datetime(tickets["created_ts"], errors="coerce", utc=True)
+    tickets["resolved_ts"] = pd.to_datetime(tickets["resolved_ts"], errors="coerce", utc=True)
+    tickets["first_response_ts"] = pd.to_datetime(tickets["first_response_ts"], errors="coerce", utc=True)
+
+    # Keep SLA outcomes numeric; unknown/missing values remain null.
+    sla_values = tickets["sla_breached"].astype("string").str.strip().str.lower()
+    tickets["sla_breached"] = sla_values.map({"true": 1.0, "false": 0.0, "1": 1.0, "0": 0.0})
+
+    # Resolution duration is only defined when both timestamps are valid.
+    tickets["resolution_hours"] = (
+        tickets["resolved_ts"] - tickets["created_ts"]
+    ).dt.total_seconds().div(3600)
+    tickets.loc[tickets["resolved_ts"].isna() | tickets["created_ts"].isna(), "resolution_hours"] = pd.NA
+
     tickets = tickets.merge(cats[["category_id","category_name"]],on="category_id",how="left")
     tickets = tickets.merge(priorities[["priority_id","priority_name"]],on="priority_id",how="left")
     tickets = tickets.merge(teams[["team_id","team_name","team_type"]],left_on="current_team_id",right_on="team_id",how="left")

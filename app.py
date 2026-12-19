@@ -88,13 +88,13 @@ if df.empty:
 
 total=len(df)
 evaluated=df.sla_breached.notna().sum()
-breach_rate=df.sla_breached.fillna(False).mean()*100
+breach_rate=df.sla_breached.mean()*100 if evaluated else 0
 resolved=df.resolved_ts.notna().sum()
 avg_resolution=df.resolution_hours.dropna().mean()
 open_tickets=total-resolved
 c1,c2,c3,c4,c5=st.columns(5)
 c1.metric("Tickets in scope",f"{total:,}")
-c2.metric("SLA breach rate",f"{breach_rate:.1f}%",help="Share of tickets flagged as SLA breached in the selected scope.")
+c2.metric("SLA breach rate",f"{breach_rate:.1f}%",help=f"Share of evaluated tickets flagged as SLA breached ({evaluated:,} evaluated; null SLA outcomes excluded).")
 c3.metric("Resolved tickets",f"{resolved:,}",f"{resolved/total*100:.1f}% of scope")
 c4.metric("Avg. resolution time",f"{avg_resolution:.1f} hrs" if pd.notna(avg_resolution) else "—")
 c5.metric("Unresolved",f"{open_tickets:,}")
@@ -183,6 +183,7 @@ elif page=="Customer Experience":
     st.subheader("Voice of the customer")
     try:
         csat=pd.read_csv(DATA/"fact_customer_satisfaction.csv",low_memory=False)
+        csat=csat[csat.ticket_id.isin(df.ticket_id)]
         scores=csat.dropna(subset=["csat_score"]).copy()
         a,b,c=st.columns(3)
         a.metric("Surveys sent",f"{len(csat):,}")
@@ -196,7 +197,7 @@ elif page=="Customer Experience":
             fig.update_layout(height=350,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",coloraxis_showscale=False)
             st.plotly_chart(fig,use_container_width=True)
         with r:
-            merged=scores.merge(tickets[["ticket_id","resolution_hours","reopen_count","is_escalated"]],on="ticket_id",how="inner")
+            merged=scores.merge(df[["ticket_id","resolution_hours","reopen_count","is_escalated"]],on="ticket_id",how="inner")
             merged["Resolution band"]=pd.cut(merged.resolution_hours,[-1,4,12,24,48,1e6],labels=["0–4h","4–12h","12–24h","24–48h","48h+"])
             band=merged.groupby("Resolution band",observed=True).csat_score.mean().reset_index()
             fig=px.line(band,x="Resolution band",y="csat_score",markers=True,template="plotly_dark",color_discrete_sequence=["#5bd2e2"])

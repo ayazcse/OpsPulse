@@ -11,27 +11,50 @@ st.set_page_config(page_title="OpsPulse | Operations Intelligence", page_icon="�
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root { --ink:#eaf0ff; --muted:#8e9ab5; --panel:#111a2d; --line:rgba(148,163,184,.14); --cyan:#56d6e8; }
+:root { --ink:#eef4ff; --muted:#91a0ba; --panel:#111c31; --line:rgba(145,170,205,.16); --cyan:#63e0e8; --violet:#9b8cff; }
 html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
-.stApp { background: radial-gradient(ellipse at 85% 0%, #192c4b 0%, #0a1020 42%, #080d19 100%); color:var(--ink); }
-.block-container { max-width:1480px; padding-top:2rem; padding-bottom:3rem; }
-h1,h2,h3 { font-family:'Space Grotesk',sans-serif !important; letter-spacing:-.04em; }
-[data-testid="stSidebar"] { background:#0d1526; border-right:1px solid var(--line); }
-[data-testid="stMetric"] { background:linear-gradient(145deg,rgba(22,35,59,.96),rgba(15,24,42,.96)); border:1px solid var(--line); border-radius:16px; padding:17px 18px; }
-[data-testid="stMetricLabel"] { color:#9aa8c2 !important; font-size:12px; }
-[data-testid="stMetricValue"] { color:#f4f7ff !important; font-family:'Space Grotesk',sans-serif; }
-[data-testid="stMetricDelta"] { font-size:12px; }
-div[data-testid="stVerticalBlockBorderWrapper"] { border-color:var(--line); }
-.stSelectbox label,.stMultiSelect label,.stDateInput label { color:#aebbd2 !important; }
-.stTabs [data-baseweb="tab-list"] { gap:8px; }
-.stTabs [data-baseweb="tab"] { background:#111a2d; border-radius:9px; padding:8px 16px; }
-div[data-testid="stPlotlyChart"] { background:rgba(17,26,45,.72); border:1px solid var(--line); border-radius:15px; padding:8px; }
-.op-eyebrow { color:#65d8e8; font-size:11px; letter-spacing:.18em; font-weight:700; text-transform:uppercase; }
-.op-sub { color:#9aa8c2; font-size:14px; }
+.stApp { background:radial-gradient(ellipse at 78% -8%,rgba(50,91,145,.32),transparent 36%),radial-gradient(ellipse at 8% 24%,rgba(50,72,130,.13),transparent 34%),#080e1b; color:var(--ink); }
+.block-container { max-width:1540px; padding-top:1.65rem; padding-bottom:3.5rem; }
+h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif !important; letter-spacing:-.045em; color:#f3f7ff; }
+h1 { font-size:2.65rem !important; font-weight:700 !important; }
+h2 { font-size:1.55rem !important; }
+h3 { font-size:1.12rem !important; letter-spacing:-.025em; }
+p,li { color:#c3cee0; }
+[data-testid="stSidebar"] { background:linear-gradient(180deg,#0d1729,#0a1221); border-right:1px solid var(--line); }
+[data-testid="stSidebar"] > div:first-child { padding-top:1.4rem; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p { color:#aab8d0; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label { padding:9px 12px; border-radius:10px; margin:2px 0; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background:rgba(99,224,232,.08); }
+[data-testid="stMetric"] { background:linear-gradient(145deg,rgba(24,39,65,.98),rgba(14,24,42,.98)); border:1px solid rgba(134,165,205,.19); border-radius:17px; padding:18px 19px; box-shadow:0 12px 28px rgba(0,0,0,.12); min-height:116px; }
+[data-testid="stMetricLabel"] { color:#9eacc4 !important; font-size:11px; font-weight:700; letter-spacing:.075em; text-transform:uppercase; }
+[data-testid="stMetricValue"] { color:#f5f8ff !important; font-family:'Space Grotesk',sans-serif; font-size:1.8rem !important; font-weight:700; }
+[data-testid="stMetricDelta"] { font-size:11px; }
+div[data-testid="stVerticalBlockBorderWrapper"] { background:linear-gradient(145deg,rgba(19,31,52,.72),rgba(12,21,37,.74)); border:1px solid var(--line); border-radius:18px; }
+.stSelectbox label,.stMultiSelect label,.stDateInput label { color:#b9c6dc !important; font-size:12px; font-weight:600; }
+.stSelectbox [data-baseweb="select"] > div,.stMultiSelect [data-baseweb="select"] > div { background:#111e33; border-color:#263a57; border-radius:10px; }
+.stDateInput input { background:#111e33; border:1px solid #263a57; border-radius:10px; color:#edf4ff; }
+.stTabs [data-baseweb="tab-list"] { gap:8px; background:#0e192b; padding:6px; border:1px solid var(--line); border-radius:13px; }
+.stTabs [data-baseweb="tab"] { background:transparent; border-radius:9px; padding:9px 16px; color:#9eacc4; }
+.stTabs [aria-selected="true"] { background:#1b2d49 !important; color:#eafcff !important; }
+div[data-testid="stPlotlyChart"] { background:linear-gradient(145deg,rgba(17,28,48,.88),rgba(12,20,35,.9)); border:1px solid var(--line); border-radius:17px; padding:10px 10px 4px; box-shadow:0 10px 25px rgba(0,0,0,.1); }
+[data-testid="stDataFrame"],[data-testid="stTable"] { border:1px solid var(--line); border-radius:13px; overflow:hidden; }
+.stButton button { border:1px solid rgba(99,224,232,.3); border-radius:10px; background:rgba(99,224,232,.1); color:#dffcff; font-weight:600; }
+.stButton button:hover { border-color:var(--cyan); background:rgba(99,224,232,.17); color:white; }
+hr { border-color:var(--line); }
+.op-eyebrow { color:#71e3e8; font-size:10px; letter-spacing:.2em; font-weight:700; text-transform:uppercase; }
+.op-sub { color:#a2b0c8; font-size:14px; line-height:1.65; }
+.op-hero { position:relative; overflow:hidden; padding:26px 30px; border:1px solid rgba(110,164,210,.22); border-radius:22px; background:radial-gradient(circle at 88% 12%,rgba(86,214,232,.18),transparent 24%),radial-gradient(circle at 72% 100%,rgba(132,113,255,.15),transparent 30%),linear-gradient(120deg,#14243c 0%,#101b30 52%,#101a2d 100%); box-shadow:0 18px 50px rgba(0,0,0,.18); }
+.op-hero:after { content:'◉'; position:absolute; right:32px; top:4px; color:rgba(120,225,235,.08); font-size:118px; line-height:1; }
+.op-hero-title { font-family:'Space Grotesk',sans-serif; font-size:35px; line-height:1.1; font-weight:700; letter-spacing:-.055em; color:#f4f8ff; margin:8px 0 7px; }
+.op-hero-copy { max-width:720px; color:#aebed5; font-size:13px; line-height:1.65; }
+.op-chip { display:inline-block; padding:5px 9px; border:1px solid rgba(99,224,232,.25); border-radius:99px; background:rgba(99,224,232,.08); color:#8ceaf0; font-size:10px; letter-spacing:.09em; font-weight:700; text-transform:uppercase; }
+.op-section { color:#edf4ff; font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:650; letter-spacing:-.025em; margin:8px 0 2px; }
+.op-section-note { color:#8192ad; font-size:11px; margin-bottom:10px; }
 .op-card { background:linear-gradient(145deg,rgba(21,34,57,.96),rgba(13,22,39,.96)); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
 .op-kicker { color:#8e9ab5; font-size:11px; text-transform:uppercase; letter-spacing:.12em; }
 .op-value { color:#f5f8ff; font-family:'Space Grotesk'; font-size:25px; font-weight:700; margin-top:5px; }
 .op-note { color:#9aa8c2; font-size:12px; margin-top:4px; }
+@media(max-width:800px) { .block-container{padding:1rem 1rem 2rem}.op-hero{padding:22px 20px}.op-hero-title{font-size:29px}.op-hero:after{right:10px;font-size:80px} }
 </style>
 """, unsafe_allow_html=True)
 
@@ -78,9 +101,13 @@ st.sidebar.divider()
 st.sidebar.caption(f"Showing {len(df):,} of {len(tickets):,} tickets")
 st.sidebar.caption("All records are synthetic and reproducible.")
 
-st.markdown('<div class="op-eyebrow">OPERATIONS PERFORMANCE / LIVE ANALYTICS</div>',unsafe_allow_html=True)
-st.title("OpsPulse")
-st.markdown('<div class="op-sub">A unified command view of service performance, workforce capacity and customer outcomes.</div>',unsafe_allow_html=True)
+st.markdown("""
+<div class="op-hero">
+  <div class="op-chip">Operations intelligence · Command centre</div>
+  <div class="op-hero-title">OpsPulse</div>
+  <div class="op-hero-copy">One connected view of service delivery, SLA exposure, team capacity and customer experience. Turn operational signals into confident decisions.</div>
+</div>
+""",unsafe_allow_html=True)
 st.write("")
 if df.empty:
     st.warning("No records match the selected filters. Expand the reporting period or selections.")

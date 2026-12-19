@@ -66,6 +66,27 @@ psql -d your_db -f sql/cleaning_views.sql
 psql -d your_db -f sql/business_questions.sql   # or run queries individually
 ```
 
+
+## Deploy the dashboard for free
+
+OpsPulse is a Streamlit app. The simplest free public hosting option is Streamlit Community Cloud:
+
+1. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
+2. Connect GitHub and authorize access to this public repository.
+3. Choose **Create app** and enter:
+   - Repository: `ayazcse/OpsPulse`
+   - Branch: `main`
+   - Main file path: `app.py`
+4. In Advanced settings, select Python **3.11** if needed, then click **Deploy**.
+
+The app uses the included `requirements.txt` and reads its synthetic CSV data from `data/raw/`. After deployment, pushes to `main` are automatically picked up by Community Cloud. See the [official deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
+
+> Render deployment is currently blocked by the workspace service cap. No existing service was deleted or resumed to make room.
+
+## Continuous integration
+
+GitHub Actions runs Python compilation, required-data/schema checks, and a Streamlit health-endpoint smoke test on pushes and pull requests to `main`.
+
 ## Start here
 1. `docs/BRD.md` — the business problem and stakeholder requests.
 2. `schema/data_dictionary.md` — the full data model.

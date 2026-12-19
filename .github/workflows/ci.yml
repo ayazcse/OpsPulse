@@ -1,0 +1,79 @@
+name: OpsPulse CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  dashboard-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dashboard dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Compile Python modules
+        run: |
+          python -m py_compile app.py
+          python -m py_compile analysis/*.py generators/*.py
+
+      - name: Validate required data files and schemas
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import pandas as pd
+
+          raw = Path("data/raw")
+          required = [
+              "fact_ticket.csv", "dim_category.csv", "dim_priority.csv",
+              "dim_team.csv", "dim_employee.csv",
+              "fact_employee_workload.csv", "fact_customer_satisfaction.csv",
+          ]
+          missing = [name for name in required if not (raw / name).is_file()]
+          if missing:
+              raise SystemExit(f"Missing required data files: {missing}")
+
+          tickets = pd.read_csv(raw / "fact_ticket.csv", nrows=5)
+          required_columns = {
+              "ticket_id", "created_ts", "resolved_ts", "sla_breached",
+              "current_team_id", "current_assignee_employee_id",
+              "priority_id", "category_id", "channel",
+          }
+          absent = required_columns - set(tickets.columns)
+          if absent:
+              raise SystemExit(f"fact_ticket.csv missing columns: {sorted(absent)}")
+
+          print("Required data files and ticket schema validated.")
+          PY
+
+      - name: Start Streamlit and check health endpoint
+        run: |
+          streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true > /tmp/opspulse.log 2>&1 &
+          APP_PID=$!
+          trap 'kill $APP_PID 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:8501/_stcore/health; then
+              echo "OpsPulse Streamlit health check passed."
+              exit 0
+            fi
+            if ! kill -0 "$APP_PID" 2>/dev/null; then
+              cat /tmp/opspulse.log
+              exit 1
+            fi
+            sleep 2
+          done
+          cat /tmp/opspulse.log
+          echo "Streamlit did not become healthy in time."
+          exit 1

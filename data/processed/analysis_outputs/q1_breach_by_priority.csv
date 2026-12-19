@@ -1,0 +1,5 @@
+priority_name,evaluated_tickets,breach_rate_pct
+P1 - Critical,5438,26.24
+P2 - High,21367,22.69
+P3 - Medium,53868,17.9
+P4 - Low,26912,11.75

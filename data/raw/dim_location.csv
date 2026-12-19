@@ -1,0 +1,7 @@
+location_id,city,state,region,office_name,timezone,opened_date
+1,Bengaluru,Karnataka,South,VaultServe Bengaluru Hub,Asia/Kolkata,2021-02-01
+2,Noida,Uttar Pradesh,North,VaultServe Noida Hub,Asia/Kolkata,2018-11-05
+3,Pune,Maharashtra,West,VaultServe Pune Hub,Asia/Kolkata,2020-09-25
+4,Hyderabad,Telangana,South,VaultServe Hyderabad Hub,Asia/Kolkata,2020-11-03
+5,Chennai,Tamil Nadu,South,VaultServe Chennai Hub,Asia/Kolkata,2021-04-04
+6,Gurugram,Haryana,North,VaultServe Gurugram Hub,Asia/Kolkata,2018-01-25

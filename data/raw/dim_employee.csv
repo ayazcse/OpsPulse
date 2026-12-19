@@ -1,0 +1,561 @@
+employee_id,employee_code,full_name,gender,date_of_birth,hire_date,exit_date,is_active,designation,department_id,team_id,location_id,manager_employee_id,shift_id,base_monthly_cost_inr
+1,VS-EMP-00001,Gaurangi Goel,Female,1995-02-14,2025-04-26,,True,Senior Associate,5,12,3,314.0,3,42798.43
+2,VS-EMP-00002,Farhan Shan,Male,1985-11-20,2024-10-25,,True,Associate,7,23,5,451.0,2,39882.37
+3,VS-EMP-00003,Nihal Vaidya,Male,1992-12-11,2024-07-13,,True,Senior Associate,4,28,3,291.0,1,43569.15
+4,VS-EMP-00004,Laksh Kashyap,Male,1985-06-05,2026-09-02,,True,Associate,1,8,2,423.0,2,35354.24
+5,VS-EMP-00005,Pranit Dani,Male,1991-12-09,2024-10-05,,True,Associate,7,19,5,164.0,3,37593.22
+6,VS-EMP-00006,Vrishti Chandra,Female,1986-07-07,2025-04-16,2025-10-16,False,Senior Associate,3,3,6,495.0,2,40082.12
+7,VS-EMP-00007,Simon Chokshi,Male,1997-09-04,2026-11-10,,True,Associate,5,29,6,152.0,4,30283.69
+8,VS-EMP-00008,Vamakshi Nagar,Female,1985-08-13,2024-01-31,,True,Associate,5,29,6,200.0,4,27333.65
+9,VS-EMP-00009,Chakrika Magar,Female,1994-04-15,2023-08-25,,True,Associate,3,4,6,51.0,3,31775.01
+10,VS-EMP-00010,Pranit Sharaf,Male,1995-11-02,2025-09-08,,True,Senior Associate,5,12,3,25.0,2,48981.28
+11,VS-EMP-00011,Farhan Walla,Male,2002-09-15,2024-09-20,,True,Associate,2,17,3,159.0,2,33595.43
+12,VS-EMP-00012,Amara Biswas,Female,1982-11-26,2025-01-21,,True,Senior Associate,3,4,6,51.0,1,49707.56
+13,VS-EMP-00013,Ira Bhasin,Female,1997-11-29,2026-12-17,,True,Senior Associate,4,1,1,291.0,2,51656.52
+14,VS-EMP-00014,Alexander Purohit,Male,1992-04-20,2023-08-08,,True,Team Lead,5,10,4,409.0,3,56790.43
+15,VS-EMP-00015,Laksh Atwal,Male,1995-04-04,2023-03-26,,True,Team Lead,5,26,2,309.0,4,51370.54
+16,VS-EMP-00016,Tanvi Cherian,Female,1996-11-23,2026-09-22,,True,Senior Associate,2,13,1,193.0,2,36855.71
+17,VS-EMP-00017,Hamsini Prabhakar,Female,1998-03-31,2024-12-16,,True,Associate,1,31,4,423.0,2,23059.81
+18,VS-EMP-00018,Ishita Pillai,Female,1988-02-20,2024-10-28,2025-06-28,False,Team Lead,5,12,3,194.0,2,57106.03
+19,VS-EMP-00019,Vamakshi Nigam,Female,1993-03-15,2026-04-12,,True,Associate,2,17,3,427.0,2,36271.86
+20,VS-EMP-00020,Tanish Balakrishnan,Male,1995-09-04,2025-12-08,,True,Associate,1,31,4,211.0,2,40547.48
+21,VS-EMP-00021,Azad Suresh,Male,1999-03-27,2024-01-31,,True,Associate,4,1,1,291.0,3,28687.68
+22,VS-EMP-00022,Bina Sem,Female,1995-01-23,2024-06-16,,True,Associate,7,23,5,83.0,1,31420.15
+23,VS-EMP-00023,Ridhi Iyer,Female,2000-04-22,2026-07-01,,True,Associate,3,7,1,70.0,1,34660.75
+24,VS-EMP-00024,Omkaar Gill,Male,1999-07-22,2024-10-06,,True,Senior Associate,5,26,2,15.0,4,35926.45
+25,VS-EMP-00025,Hardik Yohannan,Male,1998-05-26,2025-07-19,,True,Team Lead,5,12,3,405.0,1,63845.69
+26,VS-EMP-00026,Tristan Agate,Male,1994-02-04,2026-02-13,,True,Associate,3,9,4,133.0,3,32640.48
+27,VS-EMP-00027,Lila Raja,Female,2000-11-07,2026-01-16,,True,Associate,5,2,6,180.0,1,32443.41
+28,VS-EMP-00028,Girish Contractor,Male,2002-02-14,2023-03-08,,True,Associate,4,6,5,291.0,2,34677.58
+29,VS-EMP-00029,Yashasvi Tak,Female,1996-04-05,2025-10-06,,True,Associate,1,21,2,211.0,4,28078.75
+30,VS-EMP-00030,Fariq Venkataraman,Male,1994-06-29,2024-05-14,,True,Senior Associate,4,24,5,291.0,4,46337.23
+31,VS-EMP-00031,Mohammed Wason,Male,1993-06-11,2025-05-12,,True,Associate,1,25,4,211.0,4,37077.16
+32,VS-EMP-00032,Chandani Sankar,Female,2003-06-15,2023-10-02,,True,Associate,7,34,6,98.0,1,34508.88
+33,VS-EMP-00033,Jagrati Jani,Female,1983-04-02,2026-05-02,2026-06-11,False,Associate,1,14,4,423.0,2,25244.81
+34,VS-EMP-00034,Max Doctor,Male,2004-03-23,2024-09-29,,True,Senior Associate,1,8,2,423.0,2,46425.55
+35,VS-EMP-00035,Yagnesh Zacharia,Male,1992-03-19,2025-11-19,,True,Senior Associate,5,12,3,144.0,1,32593.45
+36,VS-EMP-00036,Kashvi Pathak,Female,2000-09-18,2026-06-20,,True,Associate,5,26,2,500.0,4,29769.34
+37,VS-EMP-00037,Ishaan Sem,Male,1985-02-23,2025-11-23,,True,Senior Associate,5,29,6,152.0,4,48050.43
+38,VS-EMP-00038,Mohammed Baria,Male,1995-07-23,2026-06-05,,True,Associate,1,21,2,423.0,3,26247.97
+39,VS-EMP-00039,Agastya Prabhakar,Male,1995-11-23,2025-11-09,,True,Associate,1,21,2,423.0,2,33432.65
+40,VS-EMP-00040,Aditya Balay,Male,1988-11-30,2024-02-04,,True,Associate,5,15,5,469.0,4,29610.23
+41,VS-EMP-00041,Eshana Kumer,Female,1999-11-22,2026-07-05,,True,Senior Associate,3,4,6,317.0,1,41406.62
+42,VS-EMP-00042,Naveen Sathe,Male,1999-12-08,2025-05-22,,True,Associate,3,33,4,45.0,2,30455.13
+43,VS-EMP-00043,Liam Sawhney,Male,1988-04-30,2024-04-29,,True,Associate,5,10,4,14.0,2,28961.67
+44,VS-EMP-00044,Yochana Sharaf,Female,1994-06-13,2024-09-17,,True,Associate,1,21,2,423.0,3,32947.31
+45,VS-EMP-00045,Kiaan Din,Male,2003-03-07,2025-10-18,,True,Team Lead,3,33,4,543.0,2,53600.29
+46,VS-EMP-00046,Amrita Badami,Female,1983-08-10,2025-11-10,,True,Associate,1,31,4,423.0,3,29818.77
+47,VS-EMP-00047,Gautami Pal,Female,2000-05-04,2025-06-07,,True,Associate,5,15,5,189.0,3,28592.31
+48,VS-EMP-00048,Logan Palla,Male,2003-05-10,2026-01-25,,True,Senior Associate,3,3,6,495.0,2,46212.46
+49,VS-EMP-00049,Mugdha Bose,Female,1982-01-23,2025-08-21,,True,Senior Associate,3,4,6,317.0,3,47939.01
+50,VS-EMP-00050,Raghav Date,Male,2004-05-05,2024-05-27,,True,Associate,3,3,6,482.0,2,31506.99
+51,VS-EMP-00051,Yug Goel,Male,1993-09-04,2026-08-17,,True,Team Lead,3,4,6,388.0,3,60356.03
+52,VS-EMP-00052,Pushti Memon,Female,1994-06-19,2026-11-12,,True,Associate,3,7,1,70.0,3,36455.8
+53,VS-EMP-00053,Irya Peri,Female,2002-07-28,2026-11-22,,True,Associate,4,1,1,291.0,1,30380.86
+54,VS-EMP-00054,Aishani Chakraborty,Female,2002-08-10,2024-01-31,,True,Associate,5,5,2,453.0,4,37234.98
+55,VS-EMP-00055,Quincy Bakshi,Male,1999-03-01,2025-05-07,,True,Senior Associate,3,9,4,133.0,3,42650.17
+56,VS-EMP-00056,Balveer Dugar,Male,1982-06-01,2023-06-01,,True,Associate,2,22,1,486.0,2,30683.7
+57,VS-EMP-00057,Harish Sachar,Male,1989-03-19,2025-04-20,,True,Associate,2,17,3,159.0,2,31104.08
+58,VS-EMP-00058,Noah Thakur,Male,1984-01-18,2024-11-29,,True,Associate,5,5,2,453.0,4,28498.89
+59,VS-EMP-00059,Nimrat Karnik,Female,1998-11-15,2026-02-28,,True,Associate,3,3,6,482.0,4,31025.25
+60,VS-EMP-00060,Kavya Sibal,Female,1992-03-02,2025-09-13,,True,Team Lead,5,12,3,242.0,3,68852.59
+61,VS-EMP-00061,Dev Bansal,Male,1986-01-27,2023-09-18,,True,Associate,5,11,3,73.0,1,26171.44
+62,VS-EMP-00062,Vrishti Salvi,Female,2002-09-14,2024-02-29,,True,Senior Associate,7,18,6,83.0,2,47678.18
+63,VS-EMP-00063,Wyatt Kalita,Male,1999-04-25,2026-02-11,,True,Associate,5,12,3,18.0,4,28209.9
+64,VS-EMP-00064,Maanas Balan,Male,1992-06-05,2025-03-28,,True,Senior Associate,5,29,6,399.0,4,38599.89
+65,VS-EMP-00065,Fitan Chana,Male,1988-12-24,2026-07-24,,True,Associate,3,3,6,495.0,4,31065.83
+66,VS-EMP-00066,Qasim Raj,Male,1991-06-29,2024-09-03,2026-04-10,False,Senior Associate,3,9,4,133.0,4,43308.39
+67,VS-EMP-00067,Jai Raval,Male,1991-12-02,2026-11-02,,True,Senior Associate,3,9,4,68.0,4,45677.84
+68,VS-EMP-00068,Gopal Ramesh,Male,2004-11-06,2025-09-01,,True,Team Lead,3,9,4,543.0,2,66943.87
+69,VS-EMP-00069,Janya Srivastava,Female,1983-12-31,2026-04-18,2026-10-02,False,Senior Associate,5,15,5,469.0,2,44995.99
+70,VS-EMP-00070,Triya Konda,Female,1987-01-26,2023-07-19,,True,Team Lead,3,7,1,130.0,4,64467.06
+71,VS-EMP-00071,Anirudh Sampath,Male,1999-10-18,2025-06-03,,True,Associate,5,12,3,370.0,2,38866.26
+72,VS-EMP-00072,Panini Vala,Female,1981-08-13,2023-08-15,,True,Associate,5,11,3,73.0,2,35533.55
+73,VS-EMP-00073,Adya Panchal,Female,1995-11-12,2026-12-16,,True,Team Lead,5,11,3,409.0,2,56935.65
+74,VS-EMP-00074,Panini Chauhan,Female,1983-10-29,2024-10-31,,True,Senior Associate,4,6,5,291.0,3,40475.03
+75,VS-EMP-00075,Yash Kale,Male,1992-04-04,2026-09-28,,True,Associate,3,33,4,45.0,2,32580.08
+76,VS-EMP-00076,Warda Deol,Female,1984-07-09,2024-04-15,,True,Associate,4,6,5,291.0,1,35984.02
+77,VS-EMP-00077,Chavvi Hari,Female,2004-01-16,2025-10-06,,True,Senior Associate,3,4,6,317.0,3,45307.71
+78,VS-EMP-00078,Ranbir Sami,Male,1983-11-22,2024-09-13,,True,Associate,3,9,4,68.0,3,32445.31
+79,VS-EMP-00079,Christopher Nagi,Male,2003-04-27,2026-11-06,,True,Associate,5,12,3,25.0,2,31914.59
+80,VS-EMP-00080,Lavanya Deol,Female,1995-12-28,2026-08-10,,True,Associate,1,25,4,211.0,4,35066.48
+81,VS-EMP-00081,Tanveer Bhardwaj,Male,1987-11-28,2023-05-10,,True,Associate,5,26,2,15.0,1,27784.32
+82,VS-EMP-00082,Andrew Kaul,Male,1991-09-22,2026-11-21,,True,Associate,5,26,2,366.0,3,24487.56
+83,VS-EMP-00083,Shivansh Dash,Male,1984-07-29,2023-09-09,,True,Team Lead,7,23,5,,1,65918.8
+84,VS-EMP-00084,Girindra Majumdar,Male,1990-03-12,2024-09-16,,True,Associate,1,8,2,423.0,4,35134.71
+85,VS-EMP-00085,Udarsh Srinivasan,Male,2004-01-17,2026-01-06,2026-04-06,False,Senior Associate,5,2,6,165.0,3,46650.43
+86,VS-EMP-00086,Qadim Bera,Male,1982-01-02,2024-06-05,2026-01-25,False,Senior Associate,6,27,1,494.0,1,41080.56
+87,VS-EMP-00087,Kavya Magar,Female,1981-05-27,2025-04-28,,True,Associate,5,26,2,500.0,3,34312.9
+88,VS-EMP-00088,Maanav Pai,Male,1998-09-02,2023-07-15,,True,Senior Associate,4,6,5,291.0,3,38539.97
+89,VS-EMP-00089,Farhan Sarma,Male,1986-07-26,2026-02-27,,True,Associate,6,27,1,415.0,2,32250.43
+90,VS-EMP-00090,Tanmayi Dass,Female,2003-09-24,2026-12-03,,True,Senior Associate,6,27,1,415.0,4,43066.32
+91,VS-EMP-00091,Avi Taneja,Male,1994-10-11,2025-02-08,,True,Associate,7,19,5,164.0,4,31395.02
+92,VS-EMP-00092,Rohan Luthra,Male,2000-10-07,2026-11-24,,True,Associate,6,27,1,415.0,4,33439.8
+93,VS-EMP-00093,Harish Hayre,Male,1996-09-04,2025-12-28,,True,Associate,7,19,5,263.0,3,29727.36
+94,VS-EMP-00094,Yuvraj Parmar,Male,2001-02-01,2023-12-02,,True,Associate,7,23,5,451.0,1,29901.65
+95,VS-EMP-00095,Kalpit Rattan,Male,1996-10-10,2025-11-21,,True,Associate,2,30,3,104.0,1,31082.25
+96,VS-EMP-00096,Udarsh Bhatti,Male,1986-04-07,2024-05-22,,True,Associate,5,12,3,144.0,3,34133.19
+97,VS-EMP-00097,Girik Manne,Male,1982-04-26,2025-04-05,,True,Associate,1,20,3,211.0,4,38201.53
+98,VS-EMP-00098,Upkaar Taneja,Male,2004-02-12,2023-06-19,,True,Team Lead,7,19,5,,3,59512.99
+99,VS-EMP-00099,Yasti Sant,Female,1987-06-09,2024-07-14,,True,Associate,4,24,5,291.0,2,32889.17
+100,VS-EMP-00100,Darsh Loyal,Male,2001-04-25,2025-03-13,,True,Associate,1,14,4,211.0,2,31178.26
+101,VS-EMP-00101,Ria Lata,Female,1998-01-04,2024-07-24,,True,Associate,2,17,3,159.0,2,42061.92
+102,VS-EMP-00102,Mugdha Sheth,Female,2004-09-18,2023-10-02,,True,Associate,5,26,2,15.0,4,37954.37
+103,VS-EMP-00103,Faris Gulati,Male,1988-12-21,2023-06-03,,True,Associate,5,11,3,73.0,1,28189.1
+104,VS-EMP-00104,Abhimanyu Parikh,Male,1981-01-31,2025-08-01,,True,Team Lead,2,30,3,298.0,3,58846.39
+105,VS-EMP-00105,Aarnav Bhasin,Male,2003-10-12,2025-02-08,,True,Associate,3,9,4,133.0,1,26864.31
+106,VS-EMP-00106,Bhavya Sheth,Female,1989-01-23,2025-11-07,,True,Associate,5,12,3,314.0,2,31122.27
+107,VS-EMP-00107,Dalbir Gole,Male,1995-08-22,2026-09-19,,True,Associate,5,12,3,25.0,2,34397.98
+108,VS-EMP-00108,Omisha Varma,Female,2003-12-08,2025-02-16,,True,Senior Associate,1,21,2,211.0,1,37499.93
+109,VS-EMP-00109,Manbir Ratti,Male,1996-10-23,2026-02-15,,True,Associate,5,29,6,351.0,2,39181.01
+110,VS-EMP-00110,Samesh Anand,Male,1988-08-25,2026-07-14,,True,Senior Associate,3,9,4,133.0,3,41068.32
+111,VS-EMP-00111,Lakshit Buch,Male,2001-08-29,2024-09-09,,True,Associate,4,1,1,291.0,1,26211.16
+112,VS-EMP-00112,Ojas Muni,Male,1992-08-28,2026-09-18,,True,Senior Associate,3,9,4,441.0,4,51852.5
+113,VS-EMP-00113,Aarna Konda,Female,1994-01-10,2024-03-16,,True,Senior Associate,5,10,4,14.0,2,37120.6
+114,VS-EMP-00114,Banjeet Sinha,Male,1992-08-14,2025-11-22,,True,Senior Associate,5,12,3,370.0,3,49393.3
+115,VS-EMP-00115,Robert Keer,Male,1988-04-19,2023-10-29,,True,Associate,5,29,6,152.0,4,31299.16
+116,VS-EMP-00116,Quincy Madan,Male,2001-10-09,2025-07-07,,True,Senior Associate,1,14,4,423.0,1,47210.77
+117,VS-EMP-00117,Jacob Sengupta,Male,1997-04-20,2026-05-14,,True,Associate,5,26,2,15.0,3,27780.36
+118,VS-EMP-00118,David Vora,Male,2002-04-22,2024-09-16,,True,Associate,3,3,6,482.0,4,28638.9
+119,VS-EMP-00119,Teerth Kurian,Male,1997-10-23,2024-07-31,2025-12-19,False,Associate,6,27,1,415.0,2,32344.3
+120,VS-EMP-00120,Kala Desai,Female,2000-03-23,2026-04-02,,True,Team Lead,6,32,2,465.0,2,66393.07
+121,VS-EMP-00121,Ayushman Suri,Male,1999-06-11,2026-04-09,,True,Senior Associate,2,17,3,427.0,1,40168.58
+122,VS-EMP-00122,Ryan Basak,Male,2002-06-10,2026-05-25,,True,Associate,1,31,4,211.0,2,31320.97
+123,VS-EMP-00123,Nisha Babu,Female,2002-10-20,2024-01-13,,True,Senior Associate,5,10,4,14.0,2,46509.52
+124,VS-EMP-00124,Jacob Contractor,Male,2001-08-11,2026-07-20,,True,Associate,5,2,6,165.0,2,31624.25
+125,VS-EMP-00125,Tamanna Garg,Female,1982-06-06,2024-02-27,,True,Associate,5,29,6,200.0,3,31821.43
+126,VS-EMP-00126,Oni Sawhney,Female,1987-11-16,2025-08-27,,True,Associate,4,28,3,291.0,1,37219.71
+127,VS-EMP-00127,Ranbir Sura,Male,1984-07-10,2024-07-07,,True,Associate,7,19,5,263.0,2,27983.68
+128,VS-EMP-00128,Meera Pillai,Female,1991-12-17,2024-02-17,,True,Senior Associate,4,1,1,291.0,2,48803.27
+129,VS-EMP-00129,Upasna Shere,Female,2001-03-23,2024-11-10,,True,Associate,3,9,4,133.0,4,34337.2
+130,VS-EMP-00130,Fitan Shroff,Male,1983-03-05,2024-05-09,,True,Manager,3,3,6,,3,95558.02
+131,VS-EMP-00131,Mohammed Sehgal,Male,1986-12-22,2024-06-12,,True,Associate,7,18,6,83.0,1,35812.43
+132,VS-EMP-00132,Yashoda Behl,Female,2002-10-11,2026-08-20,,True,Associate,5,11,3,73.0,2,33967.49
+133,VS-EMP-00133,Aryan Sodhi,Male,2003-01-18,2024-12-31,2026-09-07,False,Team Lead,3,9,4,130.0,4,72510.1
+134,VS-EMP-00134,Benjamin Mittal,Male,1989-05-05,2026-10-02,,True,Senior Associate,5,29,6,200.0,4,45705.37
+135,VS-EMP-00135,Gunbir Chandra,Male,1981-02-16,2026-11-28,,True,Senior Associate,5,29,6,152.0,3,53746.66
+136,VS-EMP-00136,Neha Natt,Female,1999-12-05,2024-01-29,,True,Associate,6,27,1,415.0,4,28861.85
+137,VS-EMP-00137,Ojasvi Rama,Female,1991-09-15,2025-05-05,,True,Associate,3,9,4,68.0,2,37171.68
+138,VS-EMP-00138,Abeer Palla,Male,1984-07-03,2026-06-16,,True,Associate,1,8,2,423.0,2,27004.34
+139,VS-EMP-00139,Pavani Pai,Female,1985-08-08,2025-11-08,,True,Senior Associate,5,11,3,73.0,1,38669.29
+140,VS-EMP-00140,Libni Sarma,Female,1990-08-12,2024-12-10,,True,Associate,5,11,3,73.0,3,27673.29
+141,VS-EMP-00141,Fariq Pai,Male,1987-08-26,2024-12-21,,True,Associate,3,3,6,495.0,3,35337.79
+142,VS-EMP-00142,Praneel Thakkar,Male,1995-06-15,2025-07-31,,True,Senior Associate,4,6,5,291.0,3,39761.08
+143,VS-EMP-00143,Robert Tiwari,Male,1994-10-07,2025-03-07,,True,Associate,4,24,5,291.0,1,31464.23
+144,VS-EMP-00144,Pranav Raghavan,Male,1995-06-10,2026-05-10,,True,Team Lead,5,12,3,242.0,1,66375.07
+145,VS-EMP-00145,Oeshi Dara,Female,1993-12-21,2024-09-12,,True,Associate,2,22,1,486.0,1,31035.55
+146,VS-EMP-00146,Aarini Kala,Female,1982-09-16,2026-07-11,,True,Associate,3,9,4,133.0,1,26137.02
+147,VS-EMP-00147,George Bedi,Male,2000-10-29,2026-04-09,,True,Associate,1,14,4,211.0,1,28877.06
+148,VS-EMP-00148,Harini Vasa,Female,1988-03-06,2026-06-26,,True,Associate,5,11,3,73.0,3,33387.05
+149,VS-EMP-00149,Devika Patla,Female,1994-10-22,2023-09-23,,True,Team Lead,2,17,3,298.0,2,76705.75
+150,VS-EMP-00150,Charan Devi,Male,1995-06-10,2026-09-25,,True,Associate,7,23,5,83.0,4,27478.87
+151,VS-EMP-00151,Atharv Dara,Male,1988-11-21,2023-02-15,,True,Associate,5,5,2,453.0,3,32410.49
+152,VS-EMP-00152,Varenya Bava,Female,2003-09-26,2025-11-09,,True,Team Lead,5,29,6,194.0,2,54890.75
+153,VS-EMP-00153,Vidhi Khalsa,Female,2004-04-06,2026-03-20,,True,Associate,2,16,3,159.0,3,33088.11
+154,VS-EMP-00154,Viraj Tella,Male,1984-11-29,2024-12-28,,True,Senior Associate,5,26,2,15.0,2,44064.22
+155,VS-EMP-00155,Orinder Muni,Male,1982-07-02,2025-02-23,,True,Associate,2,17,3,159.0,3,35786.18
+156,VS-EMP-00156,Urmi Tella,Female,1995-05-23,2024-10-22,,True,Associate,3,4,6,317.0,3,24634.0
+157,VS-EMP-00157,Yoshita Nadkarni,Female,1991-10-14,2024-07-25,,True,Senior Associate,7,34,6,451.0,1,52248.5
+158,VS-EMP-00158,Tanveer Sharaf,Male,1986-09-01,2025-06-30,,True,Associate,3,9,4,133.0,3,33064.93
+159,VS-EMP-00159,Pranav Muni,Male,1982-11-07,2026-02-05,,True,Team Lead,2,17,3,380.0,3,65349.3
+160,VS-EMP-00160,Faras Joshi,Male,2004-03-04,2024-07-28,,True,Senior Associate,3,3,6,495.0,4,45036.97
+161,VS-EMP-00161,Pallavi Biswas,Female,1984-11-17,2023-12-26,,True,Associate,2,30,3,104.0,2,38957.85
+162,VS-EMP-00162,Megha Naidu,Female,1988-09-25,2026-04-29,,True,Senior Associate,1,14,4,211.0,1,38511.08
+163,VS-EMP-00163,William Sandal,Male,1994-10-22,2025-04-02,,True,Senior Associate,1,8,2,423.0,3,37359.03
+164,VS-EMP-00164,Chaitaly Devi,Female,2004-03-17,2024-03-23,,True,Team Lead,7,19,5,,4,61460.27
+165,VS-EMP-00165,Veda Vohra,Female,1992-10-31,2025-06-22,,True,Team Lead,5,2,6,466.0,4,65193.38
+166,VS-EMP-00166,Luke Bora,Male,1994-04-24,2025-04-13,,True,Senior Associate,5,12,3,60.0,3,45918.3
+167,VS-EMP-00167,Pallavi Krishna,Female,1995-09-23,2026-08-08,,True,Associate,4,1,1,291.0,1,25824.56
+168,VS-EMP-00168,Vasudha Pingle,Female,1995-03-08,2024-03-29,2026-04-30,False,Associate,5,26,2,366.0,1,36508.91
+169,VS-EMP-00169,Finn Grover,Male,1998-07-12,2025-09-14,,True,Senior Associate,4,6,5,291.0,3,54277.81
+170,VS-EMP-00170,Baljiwan Chauhan,Male,1993-02-10,2023-11-16,,True,Associate,5,11,3,73.0,4,31416.75
+171,VS-EMP-00171,Meera Pal,Female,1987-03-30,2025-06-08,,True,Senior Associate,4,1,1,291.0,1,44173.64
+172,VS-EMP-00172,Suhani Brar,Female,1989-09-28,2025-04-25,2026-11-26,False,Senior Associate,1,14,4,423.0,2,49917.44
+173,VS-EMP-00173,Lekha Patel,Female,1982-06-12,2026-02-02,,True,Senior Associate,3,4,6,317.0,1,48370.87
+174,VS-EMP-00174,Siya Malhotra,Female,1996-02-27,2024-06-04,,True,Senior Associate,3,9,4,441.0,4,45322.26
+175,VS-EMP-00175,Ryan Sankaran,Male,1996-05-24,2023-02-13,,True,Associate,3,4,6,51.0,3,27862.74
+176,VS-EMP-00176,Vasudha Kapadia,Female,2002-07-12,2025-09-28,,True,Associate,4,24,5,291.0,3,34100.15
+177,VS-EMP-00177,Darsh Boase,Male,1984-06-20,2026-03-27,2026-08-10,False,Senior Associate,5,15,5,469.0,2,46820.72
+178,VS-EMP-00178,Abhiram Halder,Male,2002-07-05,2025-08-22,,True,Associate,3,9,4,133.0,3,34799.91
+179,VS-EMP-00179,Krisha Dayal,Female,1995-03-24,2025-03-07,2026-04-03,False,Senior Associate,5,29,6,351.0,4,49794.95
+180,VS-EMP-00180,Viraj Ben,Male,1982-03-15,2024-03-09,,True,Team Lead,5,2,6,466.0,1,64272.04
+181,VS-EMP-00181,Yatan Bhardwaj,Male,1988-08-12,2023-07-18,,True,Senior Associate,5,26,2,15.0,3,49110.59
+182,VS-EMP-00182,Manan Manne,Male,1998-03-04,2022-12-17,,True,Associate,3,4,6,317.0,3,27604.44
+183,VS-EMP-00183,Logan Dey,Male,1994-08-16,2024-07-08,,True,Associate,3,9,4,133.0,1,34492.59
+184,VS-EMP-00184,Girindra Tandon,Male,1982-10-12,2026-08-23,,True,Associate,7,19,5,263.0,2,34959.76
+185,VS-EMP-00185,Oni Sachdeva,Female,1994-08-09,2024-08-18,,True,Associate,2,30,3,104.0,1,35595.6
+186,VS-EMP-00186,Ubika Basak,Female,1990-10-17,2026-01-21,,True,Associate,4,24,5,291.0,2,33397.83
+187,VS-EMP-00187,Maya Ben,Female,2000-09-07,2024-09-07,,True,Senior Associate,5,12,3,25.0,3,50527.22
+188,VS-EMP-00188,Ishita Prabhakar,Female,1986-08-27,2024-11-25,,True,Associate,5,29,6,200.0,4,35123.35
+189,VS-EMP-00189,Tanay Morar,Male,2002-11-18,2024-03-29,,True,Team Lead,5,15,5,466.0,3,60458.76
+190,VS-EMP-00190,Omisha Chopra,Female,1996-06-17,2025-02-09,,True,Associate,1,14,4,211.0,4,32132.39
+191,VS-EMP-00191,Ijaya Wable,Female,1991-12-01,2025-02-13,,True,Associate,1,14,4,211.0,4,31575.43
+192,VS-EMP-00192,Ayush Pathak,Male,1991-06-22,2024-06-26,,True,Associate,5,2,6,329.0,1,27991.45
+193,VS-EMP-00193,Janya Dhawan,Female,1983-07-02,2025-03-22,,True,Team Lead,2,13,1,298.0,4,64286.43
+194,VS-EMP-00194,Ekiya Balan,Female,1995-03-02,2025-02-28,,True,Manager,5,29,6,,2,97969.27
+195,VS-EMP-00195,Warjas Wali,Male,2000-07-21,2024-03-07,,True,Associate,5,10,4,14.0,2,34608.38
+196,VS-EMP-00196,Oviya Bandi,Female,1994-12-19,2026-02-25,,True,Associate,5,12,3,370.0,1,25697.46
+197,VS-EMP-00197,Noah Keer,Male,1999-07-12,2025-02-27,,True,Associate,5,26,2,15.0,2,28161.22
+198,VS-EMP-00198,Shravya Bhandari,Female,1997-12-24,2025-01-21,,True,Associate,5,2,6,165.0,4,38737.9
+199,VS-EMP-00199,Kamala Bir,Female,1987-08-17,2024-10-14,2026-11-22,False,Senior Associate,6,27,1,415.0,2,40443.88
+200,VS-EMP-00200,Qadim Patel,Male,1989-01-29,2026-10-26,,True,Team Lead,5,29,6,194.0,1,66139.41
+201,VS-EMP-00201,Nakul Bhatt,Male,1993-10-13,2024-07-17,2025-09-06,False,Senior Associate,5,11,3,73.0,2,33957.98
+202,VS-EMP-00202,Aarna Dutt,Female,2004-08-24,2025-05-01,,True,Associate,5,2,6,535.0,3,32459.18
+203,VS-EMP-00203,Darsh Sinha,Male,2003-04-09,2024-10-26,,True,Associate,1,8,2,423.0,4,32779.77
+204,VS-EMP-00204,Aadi Ramanathan,Male,1995-07-13,2026-10-14,2026-12-10,False,Senior Associate,5,11,3,73.0,4,48567.52
+205,VS-EMP-00205,Isaiah Shenoy,Male,1992-10-27,2025-12-06,,True,Associate,7,23,5,83.0,3,26429.8
+206,VS-EMP-00206,Amaira Sahota,Female,1989-05-29,2025-02-12,,True,Senior Associate,5,12,3,60.0,3,42461.24
+207,VS-EMP-00207,Hardik Yogi,Male,1985-02-25,2025-08-16,,True,Associate,1,14,4,423.0,2,28119.7
+208,VS-EMP-00208,Shravya Bedi,Female,1990-11-14,2025-08-06,,True,Associate,2,17,3,231.0,1,31891.92
+209,VS-EMP-00209,Chanakya Gupta,Male,2002-10-07,2024-02-20,,True,Associate,5,26,2,500.0,4,27569.98
+210,VS-EMP-00210,Damini Chhabra,Female,2002-09-09,2026-05-13,,True,Associate,5,12,3,144.0,3,30323.5
+211,VS-EMP-00211,Ayush Sankar,Male,1991-03-30,2025-10-22,,True,Team Lead,1,20,3,288.0,1,74869.6
+212,VS-EMP-00212,Shravya Rajagopal,Female,1999-03-17,2024-06-19,2026-09-02,False,Associate,1,21,2,423.0,3,30434.55
+213,VS-EMP-00213,Tripti Dutta,Female,1989-08-22,2024-10-27,,True,Associate,1,31,4,423.0,4,32190.96
+214,VS-EMP-00214,Ishaan Jaggi,Male,1985-03-01,2025-11-29,,True,Associate,5,26,2,15.0,3,28890.29
+215,VS-EMP-00215,Kritika Magar,Female,2000-04-16,2026-03-01,,True,Associate,7,23,5,451.0,4,33625.96
+216,VS-EMP-00216,Darsh Sunder,Male,1983-02-07,2024-07-30,,True,Senior Associate,4,28,3,291.0,1,49782.44
+217,VS-EMP-00217,Indrajit Pant,Male,2001-12-10,2026-07-13,,True,Associate,5,26,2,500.0,1,33200.93
+218,VS-EMP-00218,Caleb Bajwa,Male,1988-02-09,2024-11-15,,True,Associate,6,27,1,494.0,1,35184.02
+219,VS-EMP-00219,Edhitha Randhawa,Female,1993-07-14,2024-08-30,,True,Associate,4,28,3,291.0,2,34946.21
+220,VS-EMP-00220,Karan Kohli,Male,1988-05-07,2023-11-18,,True,Associate,5,2,6,165.0,4,34728.31
+221,VS-EMP-00221,Samuel Arya,Male,1993-03-15,2025-04-13,,True,Associate,4,28,3,291.0,4,36780.84
+222,VS-EMP-00222,Jagat Mani,Male,1988-12-12,2026-01-25,,True,Associate,5,26,2,15.0,3,26273.93
+223,VS-EMP-00223,Jonathan Sarna,Male,1992-01-07,2026-11-14,,True,Associate,7,19,5,98.0,1,36520.84
+224,VS-EMP-00224,Aarush Narayan,Male,1988-03-30,2025-08-08,,True,Associate,5,2,6,535.0,3,38406.88
+225,VS-EMP-00225,Meghana Bajwa,Female,1992-11-14,2025-11-28,,True,Senior Associate,4,6,5,291.0,3,45142.74
+226,VS-EMP-00226,Patrick Bains,Male,1998-10-02,2026-07-14,,True,Associate,1,8,2,423.0,1,33350.79
+227,VS-EMP-00227,Rayaan Gade,Male,1986-12-21,2026-03-12,,True,Senior Associate,1,21,2,423.0,4,48217.02
+228,VS-EMP-00228,Aayush Anne,Male,2001-04-16,2024-04-26,,True,Senior Associate,1,21,2,423.0,2,43984.15
+229,VS-EMP-00229,Charan Bakshi,Male,1991-05-01,2023-09-26,,True,Senior Associate,4,24,5,291.0,1,47792.21
+230,VS-EMP-00230,Bakhshi Kala,Male,1987-07-20,2024-03-18,,True,Associate,5,29,6,399.0,4,26509.88
+231,VS-EMP-00231,Tanvi Sood,Female,1985-06-04,2024-09-13,2025-06-28,False,Team Lead,2,17,3,380.0,1,73916.53
+232,VS-EMP-00232,Darpan Parmar,Male,1986-02-04,2023-12-15,,True,Manager,1,8,2,,2,96373.09
+233,VS-EMP-00233,Fitan Nagy,Male,1996-05-20,2025-02-18,2025-11-18,False,Associate,4,1,1,291.0,1,23301.51
+234,VS-EMP-00234,Oliver Ben,Male,1996-09-08,2023-05-04,,True,Associate,3,4,6,317.0,3,29059.98
+235,VS-EMP-00235,Aishani Murty,Female,1993-07-21,2024-04-11,,True,Associate,5,29,6,152.0,3,30867.66
+236,VS-EMP-00236,Oni Yadav,Female,1990-08-06,2024-03-26,,True,Associate,3,3,6,482.0,4,31437.0
+237,VS-EMP-00237,Udyati Lalla,Female,1995-08-14,2025-05-30,,True,Associate,5,2,6,165.0,3,30183.24
+238,VS-EMP-00238,Shravya Mital,Female,1991-08-14,2025-03-07,,True,Senior Associate,6,27,1,494.0,3,45793.6
+239,VS-EMP-00239,Chavvi Anand,Female,1987-02-28,2025-04-03,,True,Associate,1,14,4,211.0,1,19392.89
+240,VS-EMP-00240,Nakul Salvi,Male,1987-12-23,2025-04-04,2026-03-03,False,Associate,1,8,2,423.0,4,26672.68
+241,VS-EMP-00241,Omaja Shenoy,Female,1994-09-18,2025-01-08,,True,Associate,5,26,2,500.0,3,34952.79
+242,VS-EMP-00242,Krish Manda,Male,1993-10-16,2025-04-30,,True,Manager,5,26,2,,4,73958.76
+243,VS-EMP-00243,Zayan Jha,Male,1981-02-10,2023-07-04,,True,Associate,7,19,5,98.0,4,31095.54
+244,VS-EMP-00244,Anika Lala,Female,1984-03-29,2025-03-27,,True,Senior Associate,5,26,2,366.0,1,55559.1
+245,VS-EMP-00245,Samuel Prabhu,Male,1983-03-27,2024-05-06,,True,Associate,5,26,2,15.0,3,35079.49
+246,VS-EMP-00246,Yash Taneja,Male,2000-06-30,2025-11-23,,True,Associate,5,11,3,73.0,4,33287.84
+247,VS-EMP-00247,Jackson Choudhary,Male,1994-09-03,2026-07-18,,True,Associate,3,3,6,495.0,3,37758.41
+248,VS-EMP-00248,Chasmum Barad,Female,2000-11-25,2025-10-15,,True,Associate,3,9,4,441.0,1,39500.79
+249,VS-EMP-00249,Ayushman Warrior,Male,2001-12-30,2025-08-20,,True,Associate,4,6,5,291.0,2,36553.22
+250,VS-EMP-00250,Shivansh Pingle,Male,1981-05-19,2026-01-09,,True,Senior Associate,5,29,6,399.0,2,44464.22
+251,VS-EMP-00251,Yashica Sekhon,Female,2000-01-11,2026-04-23,,True,Associate,5,10,4,14.0,2,30243.39
+252,VS-EMP-00252,Yashoda Brar,Female,1982-09-16,2025-08-24,,True,Associate,5,12,3,25.0,1,29110.86
+253,VS-EMP-00253,Gaurika Kala,Female,1981-04-09,2024-05-13,,True,Associate,1,21,2,211.0,3,31542.91
+254,VS-EMP-00254,Indrajit Karan,Male,1994-05-28,2024-11-28,,True,Senior Associate,2,16,3,159.0,3,43029.06
+255,VS-EMP-00255,Jack Varghese,Male,1991-05-31,2025-12-09,,True,Associate,1,14,4,211.0,3,38607.82
+256,VS-EMP-00256,Azad Goswami,Male,1990-10-07,2026-03-23,2026-06-06,False,Associate,5,2,6,535.0,1,32657.73
+257,VS-EMP-00257,Lohit Kurian,Male,1991-02-16,2026-07-03,,True,Senior Associate,2,17,3,427.0,1,46579.98
+258,VS-EMP-00258,Vrinda Jain,Female,1984-06-04,2025-12-27,,True,Associate,3,4,6,317.0,3,29823.9
+259,VS-EMP-00259,Samaksh Mishra,Male,2002-06-04,2024-10-21,,True,Associate,5,12,3,25.0,4,28891.78
+260,VS-EMP-00260,Amol Mane,Male,1991-04-30,2025-07-03,,True,Senior Associate,1,20,3,211.0,3,40645.24
+261,VS-EMP-00261,Dalbir Mann,Male,2001-12-24,2026-03-08,,True,Senior Associate,7,19,5,98.0,2,43037.75
+262,VS-EMP-00262,Lohit Sama,Male,1990-09-13,2026-11-05,,True,Manager,1,20,3,,2,89803.54
+263,VS-EMP-00263,Karan Ratta,Male,1986-07-09,2024-08-03,,True,Team Lead,7,19,5,,1,61790.02
+264,VS-EMP-00264,Gaurika Upadhyay,Female,1989-07-23,2024-09-30,,True,Senior Associate,3,3,6,495.0,2,50469.7
+265,VS-EMP-00265,Warda Setty,Female,1995-10-19,2023-06-24,,True,Associate,2,30,3,104.0,2,33932.72
+266,VS-EMP-00266,Damyanti Chandran,Female,2003-06-30,2024-12-03,,True,Associate,3,9,4,441.0,2,29317.48
+267,VS-EMP-00267,Chakradhar Vala,Male,1998-08-11,2025-10-01,,True,Associate,2,17,3,159.0,3,32837.41
+268,VS-EMP-00268,Kashish Luthra,Female,1981-09-17,2025-08-18,,True,Associate,1,14,4,423.0,4,32690.87
+269,VS-EMP-00269,Yauvani Mani,Female,1996-08-11,2023-08-14,,True,Senior Associate,5,29,6,399.0,4,40624.19
+270,VS-EMP-00270,Jagvi Golla,Female,1993-05-19,2024-08-28,,True,Associate,3,4,6,51.0,4,36818.56
+271,VS-EMP-00271,Krish Thaker,Male,1989-02-18,2025-01-19,,True,Senior Associate,5,29,6,399.0,4,45827.19
+272,VS-EMP-00272,Shivani Gokhale,Female,1983-10-01,2026-06-17,,True,Associate,4,28,3,291.0,3,28276.49
+273,VS-EMP-00273,Baghyawati Buch,Female,1985-01-13,2025-12-25,,True,Associate,5,12,3,18.0,3,36758.49
+274,VS-EMP-00274,Baljiwan Bhakta,Male,1989-07-27,2025-07-28,,True,Associate,5,2,6,165.0,3,27281.55
+275,VS-EMP-00275,Garima Dave,Female,1987-03-31,2026-01-11,,True,Senior Associate,4,6,5,291.0,4,51505.63
+276,VS-EMP-00276,Yutika Randhawa,Female,1988-09-28,2022-09-29,,True,Associate,7,23,5,83.0,2,26986.79
+277,VS-EMP-00277,Adweta Palla,Female,1982-11-05,2025-05-12,,True,Associate,5,15,5,469.0,3,32290.13
+278,VS-EMP-00278,Sanya Tara,Female,2001-04-21,2024-06-13,2026-10-20,False,Associate,5,29,6,152.0,3,24397.68
+279,VS-EMP-00279,Chasmum Das,Female,1982-10-23,2024-08-20,,True,Senior Associate,4,6,5,291.0,2,39043.46
+280,VS-EMP-00280,Girik Patla,Male,1988-12-03,2025-08-14,,True,Associate,7,23,5,83.0,1,30011.44
+281,VS-EMP-00281,Aayush Kothari,Male,1982-04-25,2026-07-24,,True,Associate,7,23,5,451.0,3,27330.76
+282,VS-EMP-00282,Mohammed Kota,Male,1982-01-25,2024-09-08,,True,Senior Associate,5,12,3,314.0,4,39093.66
+283,VS-EMP-00283,Hamsini Srivastava,Female,1993-03-07,2025-07-12,,True,Senior Associate,1,21,2,211.0,3,40779.52
+284,VS-EMP-00284,Libni Sinha,Female,1990-10-06,2024-10-21,2025-11-01,False,Associate,3,4,6,51.0,1,30780.33
+285,VS-EMP-00285,Aarush Dhawan,Male,2002-08-14,2023-11-24,,True,Associate,4,24,5,291.0,4,31966.82
+286,VS-EMP-00286,Oni Sule,Female,1984-05-14,2025-08-12,,True,Associate,5,29,6,399.0,1,25210.77
+287,VS-EMP-00287,Yuvraj Dhar,Male,1985-07-23,2025-09-01,,True,Senior Associate,5,10,4,14.0,4,47470.2
+288,VS-EMP-00288,Ranbir Sathe,Male,1996-04-09,2025-05-17,,True,Manager,1,31,4,,2,100687.93
+289,VS-EMP-00289,Amol Sawhney,Male,1989-03-31,2026-08-01,,True,Associate,3,9,4,133.0,2,41456.18
+290,VS-EMP-00290,Arin Warrior,Male,1986-09-06,2024-03-16,,True,Senior Associate,6,27,1,494.0,1,43984.18
+291,VS-EMP-00291,Aayush Oak,Male,2003-09-28,2025-03-06,,True,Team Lead,4,24,5,444.0,2,68689.66
+292,VS-EMP-00292,Vansha Kuruvilla,Female,1998-01-16,2025-10-29,,True,Manager,1,14,4,,2,107103.69
+293,VS-EMP-00293,Aarnav Bhalla,Male,1983-07-08,2024-07-11,,True,Senior Associate,5,29,6,399.0,4,42373.99
+294,VS-EMP-00294,Nihal Chacko,Male,1993-07-14,2024-02-25,,True,Associate,7,23,5,451.0,3,28254.1
+295,VS-EMP-00295,Omya Murty,Female,1993-05-16,2024-12-13,,True,Senior Associate,3,7,1,484.0,1,35253.34
+296,VS-EMP-00296,Darsh Nigam,Male,1992-09-10,2026-03-11,,True,Associate,3,3,6,482.0,3,30391.9
+297,VS-EMP-00297,Yashodhara Jhaveri,Female,1988-06-28,2026-04-08,,True,Associate,1,31,4,423.0,4,34335.54
+298,VS-EMP-00298,Nisha Gokhale,Female,2003-02-15,2023-12-23,,True,Manager,2,30,3,,2,103106.12
+299,VS-EMP-00299,Finn Krishna,Male,2001-12-01,2024-01-13,2025-09-07,False,Associate,5,5,2,453.0,4,31172.95
+300,VS-EMP-00300,Manthan Lad,Male,1989-12-09,2026-11-26,,True,Associate,1,14,4,423.0,4,27870.71
+301,VS-EMP-00301,Ishaan Mitra,Male,2000-07-01,2024-04-10,,True,Senior Associate,4,28,3,291.0,2,48033.76
+302,VS-EMP-00302,Tanay Prasad,Male,1997-09-28,2026-11-01,,True,Associate,5,29,6,200.0,2,26018.83
+303,VS-EMP-00303,Harinakshi Dasgupta,Female,2003-11-11,2024-04-22,,True,Associate,5,11,3,73.0,2,40925.32
+304,VS-EMP-00304,Nitara Shroff,Female,1997-07-26,2026-03-16,,True,Associate,5,29,6,200.0,3,37264.03
+305,VS-EMP-00305,Zayyan Gandhi,Male,1995-11-24,2025-10-06,,True,Associate,5,11,3,73.0,3,30103.78
+306,VS-EMP-00306,Akshay Wason,Male,1999-03-22,2026-06-20,2026-12-19,False,Senior Associate,5,29,6,399.0,2,41908.25
+307,VS-EMP-00307,Isha Dugal,Female,1997-07-07,2024-09-28,,True,Senior Associate,5,2,6,165.0,2,42929.84
+308,VS-EMP-00308,Daksha Dash,Female,1982-07-05,2025-04-14,,True,Associate,2,22,1,486.0,4,35479.27
+309,VS-EMP-00309,Watika Parsa,Female,1989-10-24,2024-10-15,,True,Manager,5,10,4,,1,101663.92
+310,VS-EMP-00310,Ekansh Sagar,Male,2000-03-03,2024-01-12,,True,Associate,1,21,2,423.0,3,25380.49
+311,VS-EMP-00311,Abdul Kapoor,Male,1997-05-26,2024-12-24,,True,Senior Associate,5,12,3,60.0,4,44773.06
+312,VS-EMP-00312,Vasudha Dewan,Female,1983-11-03,2024-10-07,,True,Senior Associate,1,8,2,423.0,4,52520.82
+313,VS-EMP-00313,Rayaan Dalal,Male,1985-05-25,2026-10-04,,True,Associate,5,29,6,200.0,3,33282.65
+314,VS-EMP-00314,Lucky Kohli,Male,2004-05-19,2026-03-16,2026-05-11,False,Team Lead,5,12,3,242.0,3,60401.1
+315,VS-EMP-00315,Eesha Tata,Female,1981-12-15,2023-10-07,2024-10-29,False,Senior Associate,7,19,5,164.0,2,45252.17
+316,VS-EMP-00316,Yagnesh Srivastava,Male,1981-03-17,2023-10-11,,True,Senior Associate,5,26,2,500.0,1,41170.06
+317,VS-EMP-00317,Thomas More,Male,1987-07-06,2023-05-05,,True,Team Lead,3,4,6,130.0,3,75560.27
+318,VS-EMP-00318,Tanveer Sabharwal,Male,1999-04-05,2024-04-19,,True,Associate,5,12,3,18.0,2,28410.58
+319,VS-EMP-00319,Manthan Borde,Male,1989-12-05,2025-10-28,,True,Associate,3,3,6,482.0,3,29765.85
+320,VS-EMP-00320,Balendra Talwar,Male,1989-05-07,2025-05-06,,True,Senior Associate,5,10,4,14.0,4,46415.3
+321,VS-EMP-00321,Jason Dewan,Male,2002-01-15,2024-04-02,,True,Associate,6,27,1,494.0,3,36543.07
+322,VS-EMP-00322,Hemang Nayak,Male,1986-10-28,2023-05-28,,True,Senior Associate,1,21,2,211.0,3,48641.42
+323,VS-EMP-00323,Udant Bava,Male,1996-05-30,2025-09-26,,True,Associate,1,25,4,211.0,1,34263.24
+324,VS-EMP-00324,Omaja Gokhale,Female,2000-05-10,2024-08-02,2025-12-18,False,Associate,2,30,3,104.0,2,34329.15
+325,VS-EMP-00325,Max Misra,Male,1985-01-25,2024-03-15,,True,Senior Associate,7,23,5,83.0,3,48201.33
+326,VS-EMP-00326,Vihaan Verma,Male,1999-12-01,2023-08-25,,True,Senior Associate,5,26,2,500.0,3,41708.63
+327,VS-EMP-00327,Rehaan Choudhry,Male,2001-03-19,2026-03-23,2026-11-13,False,Senior Associate,1,31,4,423.0,1,51638.69
+328,VS-EMP-00328,Nidra Sheth,Female,1996-01-24,2024-04-16,2025-01-31,False,Associate,2,22,1,486.0,1,28799.31
+329,VS-EMP-00329,Jeevika Nayar,Female,2001-12-19,2024-10-25,,True,Team Lead,5,2,6,466.0,1,63340.88
+330,VS-EMP-00330,Chaaya Bose,Female,1985-07-25,2024-03-10,,True,Senior Associate,5,12,3,314.0,1,47699.09
+331,VS-EMP-00331,Theodore Saran,Male,2004-03-05,2025-03-18,,True,Senior Associate,7,23,5,451.0,1,44789.58
+332,VS-EMP-00332,Parth Warrior,Male,1998-09-09,2024-05-15,,True,Senior Associate,1,21,2,423.0,1,45788.52
+333,VS-EMP-00333,Ekanta Bakshi,Female,1990-10-08,2025-07-07,,True,Senior Associate,5,2,6,329.0,4,38257.61
+334,VS-EMP-00334,Kai Parekh,Male,2004-10-01,2024-09-05,,True,Associate,5,12,3,370.0,3,30330.37
+335,VS-EMP-00335,Kabir Kala,Male,1993-01-12,2026-05-26,,True,Associate,3,9,4,68.0,2,30990.87
+336,VS-EMP-00336,Ayaan Kamdar,Male,1988-03-18,2025-10-24,2026-12-19,False,Senior Associate,1,25,4,423.0,4,51677.06
+337,VS-EMP-00337,Upasna Chowdhury,Female,1982-08-27,2026-08-04,,True,Associate,4,1,1,291.0,2,36073.77
+338,VS-EMP-00338,Saumya Subramanian,Female,1989-05-21,2024-10-31,,True,Senior Associate,3,33,4,45.0,1,53970.71
+339,VS-EMP-00339,Samaksh Kala,Male,1994-01-29,2023-02-20,2026-10-15,False,Associate,5,26,2,366.0,3,33442.34
+340,VS-EMP-00340,Sneha Murthy,Female,1990-04-01,2026-09-22,,True,Senior Associate,5,11,3,73.0,2,40348.33
+341,VS-EMP-00341,Hritik Keer,Male,1994-01-11,2024-04-14,,True,Associate,5,2,6,329.0,2,36282.85
+342,VS-EMP-00342,Rishi Sethi,Male,1993-08-17,2026-02-07,,True,Associate,2,30,3,104.0,4,35518.4
+343,VS-EMP-00343,Geetika Prabhakar,Female,1997-08-13,2024-03-19,,True,Senior Associate,5,12,3,25.0,4,41093.31
+344,VS-EMP-00344,Saumya Walia,Female,1994-11-01,2024-11-14,,True,Senior Associate,1,31,4,211.0,2,54726.06
+345,VS-EMP-00345,Vanya Kuruvilla,Female,1989-11-27,2025-11-03,,True,Associate,4,6,5,291.0,1,36293.92
+346,VS-EMP-00346,Prisha Mutti,Female,1991-05-23,2025-09-21,,True,Associate,5,26,2,15.0,2,34946.57
+347,VS-EMP-00347,Balendra Chandra,Male,2001-07-02,2023-02-26,,True,Senior Associate,7,34,6,263.0,3,50249.49
+348,VS-EMP-00348,Abhimanyu Bath,Male,1992-03-29,2026-07-24,,True,Senior Associate,5,12,3,370.0,2,45686.04
+349,VS-EMP-00349,Reyansh Nagi,Male,1995-12-07,2025-10-14,,True,Senior Associate,1,21,2,423.0,3,36492.55
+350,VS-EMP-00350,Sanaya Jhaveri,Female,1994-06-21,2025-12-14,,True,Associate,4,24,5,291.0,3,37293.4
+351,VS-EMP-00351,Rachit Sur,Male,2002-08-11,2025-09-03,,True,Team Lead,5,29,6,242.0,3,69054.41
+352,VS-EMP-00352,Vedant Grover,Male,2000-02-03,2025-07-05,,True,Associate,1,21,2,423.0,1,32935.05
+353,VS-EMP-00353,Oviya Magar,Female,1988-07-19,2025-02-13,,True,Associate,1,31,4,423.0,1,34897.03
+354,VS-EMP-00354,Bishakha Dey,Female,1982-09-25,2025-12-03,,True,Associate,3,9,4,441.0,4,35886.56
+355,VS-EMP-00355,Samaksh Sane,Male,1986-09-10,2024-10-23,,True,Associate,4,24,5,291.0,2,33680.21
+356,VS-EMP-00356,Siddharth Gola,Male,1997-07-27,2025-03-14,2025-07-21,False,Associate,3,9,4,441.0,3,27758.11
+357,VS-EMP-00357,Chatresh Mukherjee,Male,1994-01-03,2023-11-06,,True,Associate,1,8,2,423.0,4,29182.13
+358,VS-EMP-00358,Aryan Mannan,Male,1981-03-10,2024-03-11,,True,Associate,5,29,6,351.0,4,29565.64
+359,VS-EMP-00359,Jack Sabharwal,Male,1982-05-28,2026-09-12,,True,Associate,1,31,4,211.0,3,34453.45
+360,VS-EMP-00360,Chatresh Gulati,Male,1986-04-25,2024-04-11,,True,Associate,5,26,2,500.0,3,40167.21
+361,VS-EMP-00361,Kritika Seshadri,Female,1989-05-18,2025-05-16,2026-03-19,False,Senior Associate,7,18,6,263.0,1,40197.95
+362,VS-EMP-00362,Mohammed Grover,Male,2003-07-05,2025-02-27,,True,Associate,1,20,3,211.0,2,45386.34
+363,VS-EMP-00363,Abeer Keer,Male,1994-08-28,2025-08-21,,True,Associate,5,12,3,144.0,3,32316.36
+364,VS-EMP-00364,Yamini Saran,Female,1986-07-20,2024-12-29,,True,Associate,5,26,2,500.0,3,24251.92
+365,VS-EMP-00365,Eesha Bhatt,Female,1997-03-07,2024-07-15,,True,Associate,3,3,6,495.0,3,31660.38
+366,VS-EMP-00366,Siddharth Bala,Male,1994-03-12,2024-04-12,,True,Team Lead,5,26,2,466.0,3,58195.21
+367,VS-EMP-00367,Yagnesh Sankar,Male,1999-01-11,2026-10-21,,True,Associate,1,21,2,423.0,2,28076.46
+368,VS-EMP-00368,Abeer Chacko,Male,1995-02-05,2026-11-23,2026-12-19,False,Associate,5,12,3,60.0,4,26112.29
+369,VS-EMP-00369,Ishani Pandya,Female,1999-01-13,2026-06-30,,True,Associate,4,1,1,291.0,1,27346.94
+370,VS-EMP-00370,Onveer Yadav,Male,1986-05-15,2026-11-05,,True,Team Lead,5,12,3,309.0,2,67996.39
+371,VS-EMP-00371,Deepa Nayak,Female,1981-09-10,2025-08-18,,True,Associate,3,9,4,133.0,2,28875.29
+372,VS-EMP-00372,Laksh Chawla,Male,1984-09-26,2026-08-27,,True,Senior Associate,3,9,4,441.0,4,39620.18
+373,VS-EMP-00373,Benjamin Andra,Male,1983-09-16,2026-12-06,,True,Senior Associate,5,12,3,60.0,3,52034.36
+374,VS-EMP-00374,Gayathri Contractor,Female,2001-08-08,2024-05-27,,True,Associate,1,8,2,423.0,4,28713.95
+375,VS-EMP-00375,Udant Saxena,Male,1982-09-24,2024-03-20,2026-01-31,False,Senior Associate,5,12,3,144.0,1,44835.22
+376,VS-EMP-00376,Hardik Palan,Male,1987-02-19,2025-06-02,,True,Associate,5,12,3,60.0,1,32443.76
+377,VS-EMP-00377,William Bhasin,Male,1984-10-14,2025-07-13,,True,Senior Associate,4,1,1,291.0,2,35189.99
+378,VS-EMP-00378,Shivansh Patel,Male,1985-07-05,2026-01-21,,True,Associate,3,33,4,45.0,4,30682.53
+379,VS-EMP-00379,Peter D’Alia,Male,1997-11-22,2024-06-06,,True,Associate,2,17,3,149.0,1,41515.43
+380,VS-EMP-00380,Om Ghose,Male,1994-09-05,2023-02-23,,True,Manager,2,30,3,,2,99665.5
+381,VS-EMP-00381,Umang Batra,Male,2002-06-18,2025-10-08,,True,Senior Associate,5,12,3,18.0,1,44152.77
+382,VS-EMP-00382,Aryan Guha,Male,1991-09-25,2025-10-19,2026-07-26,False,Senior Associate,6,27,1,494.0,1,48935.43
+383,VS-EMP-00383,Samesh Rai,Male,2003-10-23,2025-11-19,2026-12-19,False,Associate,7,23,5,83.0,4,34077.19
+384,VS-EMP-00384,Yash Magar,Male,2003-05-25,2024-10-04,,True,Senior Associate,1,31,4,423.0,2,48751.61
+385,VS-EMP-00385,Kai Mangal,Male,1996-01-16,2023-03-07,,True,Manager,1,21,2,,2,90418.95
+386,VS-EMP-00386,Daniel Sur,Male,1987-07-06,2026-01-07,,True,Senior Associate,3,9,4,68.0,2,41767.02
+387,VS-EMP-00387,Ayaan Malhotra,Male,1985-11-04,2026-03-16,,True,Senior Associate,5,12,3,314.0,3,44984.55
+388,VS-EMP-00388,Varenya Dutt,Female,2001-06-24,2026-12-05,,True,Manager,3,33,4,,2,104605.4
+389,VS-EMP-00389,Sai Kamdar,Male,1984-02-26,2025-02-17,2026-11-10,False,Associate,1,20,3,211.0,3,31607.93
+390,VS-EMP-00390,Jackson Sundaram,Male,2001-12-12,2026-08-28,2026-11-19,False,Associate,5,29,6,152.0,1,28912.83
+391,VS-EMP-00391,Yagnesh Gour,Male,1986-03-23,2025-12-29,,True,Associate,5,29,6,351.0,1,32286.1
+392,VS-EMP-00392,Zashil Gaba,Male,2000-01-01,2026-05-21,,True,Associate,2,17,3,427.0,2,25384.98
+393,VS-EMP-00393,Yahvi Babu,Female,1985-09-01,2024-03-01,,True,Associate,1,8,2,423.0,1,27667.66
+394,VS-EMP-00394,Pratyush Loke,Male,1983-09-12,2026-03-09,,True,Senior Associate,4,6,5,291.0,2,43459.71
+395,VS-EMP-00395,Vamakshi Acharya,Female,1992-10-18,2024-08-18,,True,Senior Associate,7,23,5,451.0,3,53881.6
+396,VS-EMP-00396,Banjeet Sheth,Male,1994-07-08,2024-11-16,,True,Associate,5,11,3,73.0,3,30560.78
+397,VS-EMP-00397,Ishani Biswas,Female,1986-03-27,2023-03-09,,True,Senior Associate,5,26,2,15.0,2,38034.96
+398,VS-EMP-00398,Krishna Roy,Female,1981-08-11,2025-01-07,,True,Associate,5,2,6,535.0,4,26691.49
+399,VS-EMP-00399,Hemal Nagy,Female,1988-04-03,2023-08-24,,True,Team Lead,5,29,6,194.0,3,56429.42
+400,VS-EMP-00400,Vrinda Gala,Female,2000-05-09,2024-07-03,,True,Senior Associate,6,27,1,415.0,4,38660.74
+401,VS-EMP-00401,Bhavna Jaggi,Female,1984-11-13,2024-05-16,,True,Associate,5,12,3,144.0,3,31992.44
+402,VS-EMP-00402,Aditya Behl,Male,1983-12-15,2024-03-20,,True,Associate,7,23,5,451.0,1,37943.67
+403,VS-EMP-00403,Elijah Kata,Male,1998-06-26,2024-02-10,,True,Associate,5,26,2,366.0,1,25235.02
+404,VS-EMP-00404,Chakradhar Pall,Male,1996-07-22,2026-02-06,,True,Associate,3,9,4,133.0,1,35773.11
+405,VS-EMP-00405,Akshay Gade,Male,1983-08-23,2025-10-28,,True,Manager,5,12,3,,2,96633.7
+406,VS-EMP-00406,Aarush Sani,Male,1982-02-19,2025-10-09,,True,Senior Associate,3,4,6,317.0,2,35067.92
+407,VS-EMP-00407,Viraj Bhargava,Male,1996-08-11,2025-06-02,,True,Senior Associate,3,4,6,317.0,2,42830.46
+408,VS-EMP-00408,Daniel Mistry,Male,1986-03-04,2025-09-03,2025-11-24,False,Associate,5,15,5,469.0,1,38934.66
+409,VS-EMP-00409,Harish Dugar,Male,2001-09-02,2026-11-03,,True,Manager,5,11,3,,1,90392.99
+410,VS-EMP-00410,Zayan Bal,Male,1990-11-01,2024-11-04,,True,Manager,1,8,2,,3,114433.34
+411,VS-EMP-00411,Gopal Rajagopalan,Male,1989-04-22,2025-10-02,,True,Associate,7,18,6,451.0,2,37143.84
+412,VS-EMP-00412,Garima Borde,Female,1991-05-05,2024-10-17,,True,Associate,3,9,4,133.0,3,27072.6
+413,VS-EMP-00413,Eiravati Srinivasan,Female,1988-09-03,2024-09-28,,True,Associate,7,19,5,263.0,2,35046.36
+414,VS-EMP-00414,Baljiwan Sani,Male,1992-05-07,2026-09-04,,True,Associate,5,10,4,14.0,2,35402.65
+415,VS-EMP-00415,Yagnesh Dora,Male,1992-11-15,2026-05-24,,True,Team Lead,6,27,1,461.0,3,72581.48
+416,VS-EMP-00416,Zarna Nayak,Female,2001-08-04,2023-05-04,,True,Associate,5,11,3,73.0,3,29499.88
+417,VS-EMP-00417,Urvi Kala,Female,2004-01-03,2024-10-19,,True,Associate,3,33,4,45.0,3,33392.64
+418,VS-EMP-00418,Tejas Choudhury,Male,1996-07-20,2025-12-12,,True,Senior Associate,3,4,6,51.0,2,50592.83
+419,VS-EMP-00419,Manbir Kunda,Male,1997-05-20,2025-08-06,,True,Associate,5,12,3,25.0,4,33276.39
+420,VS-EMP-00420,Aashi Pandit,Female,2003-02-28,2023-11-13,,True,Associate,6,27,1,494.0,1,26303.23
+421,VS-EMP-00421,Chatresh De,Male,1987-02-19,2025-08-27,,True,Associate,1,14,4,423.0,2,27175.64
+422,VS-EMP-00422,Teerth Deep,Male,1995-08-29,2025-12-24,,True,Associate,1,31,4,211.0,4,22958.46
+423,VS-EMP-00423,Arya Mani,Female,1991-11-07,2025-06-18,,True,Team Lead,1,8,2,410.0,4,67101.22
+424,VS-EMP-00424,Ekanta Nayak,Female,1987-10-07,2025-01-11,,True,Associate,5,11,3,73.0,3,41124.8
+425,VS-EMP-00425,Zansi Basak,Female,1994-02-24,2025-04-01,,True,Associate,2,22,1,486.0,4,29432.6
+426,VS-EMP-00426,Kavya Wali,Female,2004-04-14,2023-03-30,,True,Senior Associate,5,11,3,73.0,1,43538.26
+427,VS-EMP-00427,Forum Borra,Female,1983-06-04,2025-11-04,,True,Team Lead,2,17,3,380.0,4,54261.21
+428,VS-EMP-00428,Vamakshi Talwar,Female,1999-04-30,2024-10-24,,True,Associate,3,33,4,45.0,3,38213.36
+429,VS-EMP-00429,Aarna Nayar,Female,1986-07-07,2026-11-29,,True,Senior Associate,3,33,4,45.0,3,51965.23
+430,VS-EMP-00430,Samesh Talwar,Male,1987-01-19,2026-02-13,2026-12-19,False,Associate,5,11,3,73.0,1,34803.51
+431,VS-EMP-00431,Nisha Chatterjee,Female,1983-01-11,2025-01-19,,True,Associate,3,9,4,441.0,1,30504.94
+432,VS-EMP-00432,Radha Khalsa,Female,1985-08-03,2025-12-14,,True,Associate,4,1,1,291.0,3,31081.29
+433,VS-EMP-00433,Sneha Nath,Female,2002-01-02,2026-04-10,2026-11-01,False,Associate,3,9,4,68.0,4,28660.89
+434,VS-EMP-00434,Chaitanya Solanki,Male,2003-07-04,2025-08-05,,True,Senior Associate,1,31,4,211.0,4,46084.07
+435,VS-EMP-00435,Alexander Saxena,Male,2003-12-16,2024-07-03,,True,Associate,3,9,4,68.0,1,27707.1
+436,VS-EMP-00436,Xalak Ravi,Female,1987-11-23,2024-01-31,,True,Senior Associate,4,1,1,291.0,3,44969.56
+437,VS-EMP-00437,Veda Nath,Female,1992-05-26,2026-07-10,,True,Associate,2,17,3,149.0,4,32977.97
+438,VS-EMP-00438,Wakeeta Wason,Female,1982-11-18,2026-02-25,,True,Senior Associate,1,31,4,423.0,3,57062.6
+439,VS-EMP-00439,Odika Keer,Female,1986-06-01,2026-07-02,,True,Senior Associate,1,31,4,211.0,3,43390.73
+440,VS-EMP-00440,Megha Chokshi,Female,1986-05-23,2026-06-06,,True,Associate,2,16,3,159.0,2,35951.91
+441,VS-EMP-00441,Jasmit Kala,Female,1989-04-02,2025-05-18,,True,Team Lead,3,9,4,543.0,3,62605.58
+442,VS-EMP-00442,Mitesh Mittal,Male,1996-07-07,2025-10-16,,True,Associate,7,23,5,83.0,2,30883.97
+443,VS-EMP-00443,Samesh Hans,Male,1986-10-17,2026-01-16,,True,Senior Associate,3,4,6,51.0,2,49264.11
+444,VS-EMP-00444,Gagan Shere,Male,1999-09-09,2022-10-27,,True,Manager,4,6,5,,2,96406.7
+445,VS-EMP-00445,Varenya Madan,Female,1992-12-06,2026-06-23,,True,Associate,5,12,3,18.0,4,30779.93
+446,VS-EMP-00446,Fiyaz Vyas,Male,1987-06-10,2026-08-18,,True,Senior Associate,3,3,6,495.0,3,42856.7
+447,VS-EMP-00447,Triveni Sathe,Female,1985-03-31,2023-12-09,,True,Associate,3,4,6,317.0,4,38722.36
+448,VS-EMP-00448,Priya Subramanian,Female,1988-03-04,2025-06-25,,True,Associate,5,12,3,18.0,2,28216.31
+449,VS-EMP-00449,Vyanjana Wason,Female,1983-12-15,2026-06-06,,True,Associate,2,30,3,104.0,1,36990.61
+450,VS-EMP-00450,Fariq Raval,Male,1998-09-12,2023-03-06,,True,Associate,1,21,2,423.0,3,32580.49
+451,VS-EMP-00451,Amaira Panchal,Female,1991-05-13,2025-08-13,,True,Team Lead,7,23,5,,3,63705.34
+452,VS-EMP-00452,Ikbal Shere,Male,2001-11-26,2024-05-29,2026-09-27,False,Associate,3,4,6,317.0,2,36608.22
+453,VS-EMP-00453,Fitan Agarwal,Male,1997-08-11,2026-08-20,,True,Team Lead,5,5,2,466.0,4,61025.06
+454,VS-EMP-00454,Bahadurjit Saran,Male,1992-11-13,2023-11-19,,True,Associate,5,10,4,14.0,4,28982.32
+455,VS-EMP-00455,Maanas Patel,Male,1984-02-12,2024-05-16,,True,Associate,5,12,3,314.0,1,24508.39
+456,VS-EMP-00456,Aditya Ahuja,Male,2001-09-11,2024-08-29,,True,Senior Associate,1,20,3,211.0,4,45593.75
+457,VS-EMP-00457,Praneel Sheth,Male,1994-04-01,2025-07-15,,True,Senior Associate,4,24,5,291.0,1,38966.59
+458,VS-EMP-00458,Neha Tella,Female,1997-12-25,2025-06-28,,True,Senior Associate,5,5,2,453.0,2,45394.41
+459,VS-EMP-00459,Viraj Sangha,Male,1996-01-06,2024-06-24,,True,Associate,5,26,2,366.0,4,32009.48
+460,VS-EMP-00460,Reyansh Ahuja,Male,1997-06-20,2026-09-25,,True,Senior Associate,4,6,5,291.0,1,54598.4
+461,VS-EMP-00461,Daniel Apte,Male,1984-12-31,2025-12-24,,True,Manager,6,27,1,,2,97666.89
+462,VS-EMP-00462,Gaurang Nagi,Male,2001-01-21,2025-07-01,,True,Associate,1,25,4,423.0,4,32497.5
+463,VS-EMP-00463,Oni Upadhyay,Female,1993-09-13,2026-12-14,,True,Associate,5,29,6,399.0,2,35457.08
+464,VS-EMP-00464,Maya Garg,Female,1990-10-21,2024-12-07,,True,Associate,5,12,3,18.0,4,28068.72
+465,VS-EMP-00465,Wriddhish Prashad,Male,1982-01-17,2025-01-11,,True,Manager,6,27,1,,3,98911.23
+466,VS-EMP-00466,Bakhshi Loyal,Male,1996-01-13,2024-03-11,,True,Manager,5,12,3,,3,79937.57
+467,VS-EMP-00467,Sathvik Balay,Male,1999-04-04,2023-10-30,,True,Associate,7,19,5,164.0,2,30950.05
+468,VS-EMP-00468,Gaurav Ahluwalia,Male,1990-10-07,2022-12-18,,True,Associate,7,23,5,83.0,4,41888.05
+469,VS-EMP-00469,Wahab Kumar,Male,1993-03-26,2026-09-12,2026-12-11,False,Team Lead,5,15,5,405.0,2,57771.7
+470,VS-EMP-00470,Amol Dasgupta,Male,1999-09-02,2024-11-28,,True,Associate,3,33,4,45.0,1,37111.67
+471,VS-EMP-00471,Manthan Desai,Male,1993-11-20,2025-09-14,,True,Associate,3,9,4,68.0,3,37759.05
+472,VS-EMP-00472,Tanay Memon,Male,1981-10-17,2026-03-12,,True,Associate,7,34,6,451.0,1,30473.99
+473,VS-EMP-00473,Ojas Tak,Male,1990-03-30,2023-06-09,,True,Senior Associate,1,21,2,211.0,2,55253.55
+474,VS-EMP-00474,Chandran Vig,Male,2002-09-27,2024-09-07,,True,Associate,4,24,5,291.0,3,32030.56
+475,VS-EMP-00475,Raghav Sodhi,Male,1994-11-27,2026-02-26,,True,Senior Associate,3,33,4,45.0,4,45857.29
+476,VS-EMP-00476,Mitesh Shah,Male,1992-09-06,2024-06-16,2025-08-18,False,Associate,3,9,4,68.0,4,35069.17
+477,VS-EMP-00477,Dayamai Hans,Female,1984-08-16,2025-11-01,,True,Associate,3,4,6,317.0,4,28339.18
+478,VS-EMP-00478,Watika Kanda,Female,2002-04-07,2025-02-08,,True,Associate,5,26,2,500.0,2,40406.41
+479,VS-EMP-00479,Aarnav More,Male,2000-03-12,2026-11-27,,True,Senior Associate,6,27,1,494.0,4,47321.04
+480,VS-EMP-00480,Udant Mukhopadhyay,Male,1999-02-28,2024-12-23,,True,Associate,5,29,6,152.0,2,29628.71
+481,VS-EMP-00481,Aahana Sane,Female,1992-01-26,2023-11-27,,True,Associate,2,17,3,149.0,2,26007.93
+482,VS-EMP-00482,Ishanvi Saha,Female,1982-05-02,2026-01-02,,True,Team Lead,3,3,6,130.0,3,70432.24
+483,VS-EMP-00483,Ansh Samra,Male,2004-11-07,2025-06-20,,True,Associate,6,27,1,415.0,2,35209.69
+484,VS-EMP-00484,Harita Wadhwa,Female,2003-04-07,2024-03-04,,True,Team Lead,3,7,1,130.0,3,68387.46
+485,VS-EMP-00485,Yashasvi Uppal,Female,2001-07-13,2024-04-16,,True,Associate,1,8,2,423.0,2,33063.51
+486,VS-EMP-00486,Abhimanyu Kala,Male,1986-08-12,2023-11-28,,True,Team Lead,2,22,1,380.0,3,59048.82
+487,VS-EMP-00487,Andrew Nigam,Male,1981-01-14,2026-10-14,,True,Associate,6,27,1,415.0,3,32399.01
+488,VS-EMP-00488,Sai Iyengar,Female,1999-03-15,2024-09-11,2024-12-14,False,Senior Associate,1,20,3,211.0,3,42224.23
+489,VS-EMP-00489,Champak Dugal,Male,1999-12-16,2026-05-05,,True,Senior Associate,3,9,4,68.0,2,45639.05
+490,VS-EMP-00490,Gautam Bhatnagar,Male,1995-08-25,2026-02-20,,True,Associate,3,9,4,133.0,3,29142.03
+491,VS-EMP-00491,Finn Tank,Male,1986-12-25,2024-01-01,,True,Associate,5,10,4,14.0,3,34598.92
+492,VS-EMP-00492,Chavvi Bhasin,Female,1987-04-22,2026-09-21,,True,Associate,1,20,3,211.0,3,37914.61
+493,VS-EMP-00493,Girik Kamdar,Male,1996-01-01,2025-10-16,,True,Associate,4,28,3,291.0,4,33965.11
+494,VS-EMP-00494,Tanvi Devi,Female,1992-11-19,2025-06-22,,True,Team Lead,6,27,1,461.0,1,66443.84
+495,VS-EMP-00495,Charan Sandal,Male,1993-12-23,2024-07-12,,True,Team Lead,3,3,6,543.0,1,53358.76
+496,VS-EMP-00496,Chandani Badal,Female,1983-07-11,2026-06-06,,True,Associate,7,19,5,263.0,1,29007.18
+497,VS-EMP-00497,Wazir Dayal,Male,1995-09-25,2026-10-06,,True,Senior Associate,5,29,6,351.0,4,37540.68
+498,VS-EMP-00498,Nathaniel Raj,Male,1992-11-07,2024-03-22,,True,Associate,1,8,2,423.0,3,32424.84
+499,VS-EMP-00499,Ryan Parekh,Male,1988-01-24,2024-10-21,,True,Associate,5,10,4,14.0,2,26270.93
+500,VS-EMP-00500,Dhruv Date,Male,1994-02-11,2024-12-30,,True,Team Lead,5,26,2,194.0,3,62687.35
+501,VS-EMP-00501,Qasim Mani,Male,1987-05-11,2025-04-03,,True,Associate,1,8,2,423.0,3,36425.4
+502,VS-EMP-00502,Megha Gokhale,Female,1984-06-23,2026-07-16,,True,Senior Associate,5,26,2,366.0,4,45200.25
+503,VS-EMP-00503,Jack Dhar,Male,2002-03-25,2024-05-29,,True,Associate,1,21,2,423.0,1,29876.2
+504,VS-EMP-00504,Jeevika Prabhu,Female,1985-02-07,2025-01-21,,True,Senior Associate,5,29,6,200.0,2,45455.91
+505,VS-EMP-00505,Bhavika Sama,Female,1993-02-25,2026-05-04,,True,Associate,1,21,2,423.0,1,35013.7
+506,VS-EMP-00506,Nakul Subramaniam,Male,1988-06-20,2023-05-02,,True,Senior Associate,3,4,6,51.0,4,44182.06
+507,VS-EMP-00507,Harita Brahmbhatt,Female,1992-10-21,2024-03-06,,True,Senior Associate,5,10,4,14.0,1,47324.99
+508,VS-EMP-00508,Rohan Shah,Male,1994-01-13,2025-08-15,,True,Associate,1,21,2,211.0,4,29792.53
+509,VS-EMP-00509,Vivaan Samra,Male,1985-02-25,2026-04-24,,True,Associate,3,3,6,495.0,1,31749.33
+510,VS-EMP-00510,Tejas Date,Male,2004-01-11,2026-07-23,,True,Associate,3,9,4,441.0,2,33880.92
+511,VS-EMP-00511,Laksh More,Male,1997-03-12,2026-12-15,,True,Associate,6,27,1,494.0,3,29931.59
+512,VS-EMP-00512,Falan Chana,Male,1985-01-19,2025-02-03,2026-06-09,False,Associate,5,26,2,15.0,1,28068.68
+513,VS-EMP-00513,Ria Roy,Female,1981-05-27,2024-01-15,,True,Associate,2,17,3,159.0,3,25710.54
+514,VS-EMP-00514,Arin Swamy,Male,1998-07-02,2026-07-15,,True,Associate,3,4,6,51.0,3,26586.64
+515,VS-EMP-00515,Radhika Muni,Female,1985-11-14,2026-06-13,,True,Senior Associate,7,19,5,164.0,2,46334.5
+516,VS-EMP-00516,Tanish Kuruvilla,Male,1982-11-24,2026-10-21,2026-11-25,False,Associate,1,20,3,211.0,3,37464.72
+517,VS-EMP-00517,Luke Narayan,Male,1990-02-04,2025-08-25,,True,Senior Associate,5,11,3,73.0,3,40416.95
+518,VS-EMP-00518,Naksh Lanka,Male,2003-01-12,2024-12-18,,True,Senior Associate,7,23,5,451.0,4,47279.29
+519,VS-EMP-00519,Jeet Grewal,Male,1984-02-08,2024-03-28,,True,Senior Associate,1,8,2,423.0,1,45855.84
+520,VS-EMP-00520,Gautami Gaba,Female,1985-06-29,2025-07-10,,True,Associate,4,28,3,291.0,4,31739.17
+521,VS-EMP-00521,Ikshita Dua,Female,1988-02-10,2025-04-14,,True,Associate,1,14,4,211.0,1,30717.6
+522,VS-EMP-00522,Orinder Dayal,Male,2003-04-19,2023-01-10,,True,Senior Associate,5,11,3,73.0,4,39184.96
+523,VS-EMP-00523,Divya Dhingra,Female,2001-08-14,2025-05-18,,True,Senior Associate,4,1,1,291.0,2,43757.96
+524,VS-EMP-00524,Bhavna Ratta,Female,1998-04-26,2024-12-30,,True,Associate,1,14,4,423.0,4,30679.34
+525,VS-EMP-00525,Warinder Rout,Male,2002-06-07,2025-03-02,,True,Senior Associate,5,11,3,73.0,3,44878.05
+526,VS-EMP-00526,Chandran Behl,Male,1997-07-09,2025-06-20,,True,Associate,3,33,4,45.0,2,27005.47
+527,VS-EMP-00527,Maya Bera,Female,1996-12-20,2026-06-15,,True,Associate,1,31,4,423.0,3,38433.94
+528,VS-EMP-00528,Daksh Vasa,Male,2002-07-31,2025-02-22,2026-03-03,False,Associate,1,14,4,423.0,1,32348.26
+529,VS-EMP-00529,Vivaan Bali,Male,1993-12-31,2023-05-16,,True,Associate,5,26,2,500.0,2,31219.68
+530,VS-EMP-00530,Zinal Savant,Female,1994-01-12,2025-08-25,,True,Senior Associate,5,29,6,200.0,1,50550.37
+531,VS-EMP-00531,Krisha Goda,Female,1983-09-27,2026-03-28,,True,Associate,3,9,4,133.0,4,34010.09
+532,VS-EMP-00532,Wazir Chahal,Male,2003-12-15,2026-01-26,,True,Associate,5,2,6,535.0,1,25449.78
+533,VS-EMP-00533,Zinal Kara,Female,1984-03-20,2026-09-15,,True,Senior Associate,3,4,6,51.0,2,37087.92
+534,VS-EMP-00534,Nikita Rajagopal,Female,1990-05-18,2026-01-19,,True,Associate,1,31,4,211.0,4,33375.47
+535,VS-EMP-00535,Bina Ravi,Female,1999-05-23,2026-05-31,,True,Team Lead,5,2,6,409.0,1,55955.86
+536,VS-EMP-00536,Umang Varty,Male,1989-08-17,2026-10-11,,True,Associate,5,12,3,370.0,3,32132.23
+537,VS-EMP-00537,Wridesh Nayak,Male,1988-05-09,2026-07-12,,True,Associate,3,9,4,441.0,2,23554.58
+538,VS-EMP-00538,Nimrat Naidu,Female,1989-02-15,2025-01-01,,True,Associate,5,26,2,366.0,4,34133.08
+539,VS-EMP-00539,Matthew Bahl,Male,1995-06-27,2026-11-04,,True,Associate,1,20,3,211.0,3,30528.09
+540,VS-EMP-00540,Jai Badami,Male,1981-09-19,2023-11-04,,True,Associate,3,4,6,51.0,2,27121.0
+541,VS-EMP-00541,Bahadurjit Tara,Male,1988-05-05,2024-06-11,,True,Associate,5,15,5,469.0,3,24342.96
+542,VS-EMP-00542,Viraj Bedi,Male,1988-01-21,2026-02-14,,True,Associate,3,4,6,51.0,1,32432.26
+543,VS-EMP-00543,Shravya Kaul,Female,2003-09-04,2024-04-10,,True,Manager,3,4,6,,2,107014.41
+544,VS-EMP-00544,Nitara Barman,Female,2002-01-12,2024-08-02,,True,Senior Associate,5,15,5,189.0,4,44604.07
+545,VS-EMP-00545,Abhiram Sundaram,Male,1993-12-31,2025-04-08,,True,Senior Associate,7,19,5,263.0,4,49966.34
+546,VS-EMP-00546,Anthony Chana,Male,1989-08-05,2026-04-28,,True,Associate,5,2,6,180.0,3,36886.9
+547,VS-EMP-00547,Jack Kar,Male,1995-11-03,2025-02-08,,True,Associate,5,12,3,25.0,1,24867.76
+548,VS-EMP-00548,Bachittar Gandhi,Male,1995-06-02,2025-02-04,,True,Associate,1,14,4,211.0,3,28714.42
+549,VS-EMP-00549,Chandani Loke,Female,1997-07-03,2025-02-04,2026-07-17,False,Senior Associate,5,11,3,73.0,4,46831.51
+550,VS-EMP-00550,Pushti Sridhar,Female,1990-08-24,2024-04-10,,True,Senior Associate,2,17,3,149.0,1,42800.53
+551,VS-EMP-00551,Tejas Yohannan,Male,2003-09-26,2024-12-18,,True,Associate,2,17,3,231.0,4,30491.5
+552,VS-EMP-00552,Jatin Swamy,Male,1996-09-27,2024-05-12,,True,Senior Associate,2,30,3,104.0,2,43436.95
+553,VS-EMP-00553,Anmol Lalla,Male,2000-08-25,2026-10-27,,True,Associate,3,9,4,68.0,3,32218.12
+554,VS-EMP-00554,Jai Bail,Male,1987-12-06,2024-10-04,,True,Senior Associate,7,19,5,98.0,2,48294.29
+555,VS-EMP-00555,Madhav Virk,Male,1989-04-02,2025-10-29,,True,Senior Associate,3,3,6,482.0,1,39286.95
+556,VS-EMP-00556,Ubika Mand,Female,2000-12-15,2025-08-11,,True,Associate,3,4,6,317.0,1,29887.52
+557,VS-EMP-00557,Ishwar Chatterjee,Male,1998-10-13,2026-01-11,,True,Associate,1,8,2,423.0,4,37803.08
+558,VS-EMP-00558,Libni Dash,Female,2003-03-27,2026-03-13,2026-11-13,False,Senior Associate,3,9,4,68.0,3,46357.75
+559,VS-EMP-00559,Parth Bandi,Male,1995-01-23,2025-06-18,,True,Associate,5,12,3,144.0,4,30072.62
+560,VS-EMP-00560,Arin Keer,Male,1989-08-21,2026-11-11,,True,Associate,3,4,6,51.0,2,34022.11

@@ -1,0 +1,11 @@
+category_name,resolved_tickets,total_resolution_hours,median_resolution_hours,mean_resolution_hours
+Application Bug,19068,459476.0,15.51,24.1
+Login & Access,17843,448436.0,16.21,25.13
+Billing,14352,382921.0,17.19,26.68
+Data & Reporting,9994,297013.0,19.41,29.72
+Network & Connectivity,11082,275596.0,16.07,24.87
+General Inquiry,9215,250696.0,17.05,27.21
+Onboarding,7866,223563.0,18.02,28.42
+Service Request,6635,178519.0,17.5,26.91
+Security,5432,159020.0,18.79,29.27
+Hardware/Device,4914,124154.0,15.89,25.27

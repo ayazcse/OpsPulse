@@ -1,0 +1,5 @@
+shift_name,is_night_shift,evaluated_tickets,breach_rate_pct
+Night / US-Overlap,True,23764,21.24
+Evening (IST),False,38250,17.2
+Early Morning,False,27949,16.65
+Day (IST),False,17622,15.88

@@ -1,0 +1,2 @@
+total_tickets,missing_first_response,missing_sla_policy,bad_duration,invalid_status,duplicated_ticket_numbers,orphaned_assignments
+108000,4320.0,1080.0,541.0,864.0,641,2435

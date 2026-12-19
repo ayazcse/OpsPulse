@@ -1,0 +1,19 @@
+team_name,department_name,total_tickets,resolved_tickets,breached_tickets,total_cost_inr,cost_per_ticket_inr,cost_per_resolved_ticket_inr,cost_per_breach_inr
+Technical Team 09,Customer Onboarding,1554,1532.0,253.0,25483354.0,16398.55,16634.04,100724.72
+Onboarding Team 04,Customer Onboarding,1616,1596.0,299.0,24515594.0,15170.54,15360.65,81991.95
+Escalations Team 03,Customer Onboarding,1598,1579.0,282.0,16350468.0,10231.83,10354.95,57980.38
+Technical Team 17,Billing & Accounts,2970,2925.0,544.0,16220528.0,5461.46,5545.48,29817.15
+Billing Team 33,Customer Onboarding,1573,1550.0,286.0,8424804.0,5355.88,5435.36,29457.36
+Escalations Team 30,Billing & Accounts,2911,2868.0,463.0,12560861.0,4314.96,4379.66,27129.29
+Billing Team 07,Customer Onboarding,1638,1609.0,324.0,5063461.0,3091.25,3146.96,15627.97
+Billing Team 08,Technical Support,8520,8386.0,1495.0,21291595.0,2499.01,2538.95,14241.87
+Escalations Team 21,Technical Support,8659,8531.0,1610.0,19502369.0,2252.27,2286.06,12113.27
+Technical Team 22,Billing & Accounts,2893,2847.0,492.0,5231607.0,1808.37,1837.59,10633.35
+Technical Team 31,Technical Support,8522,8414.0,1507.0,13192426.0,1548.04,1567.91,8754.1
+Onboarding Team 14,Technical Support,8819,8693.0,1683.0,13193481.0,1496.03,1517.71,7839.26
+Retention Team 27,Platform Operations,17011,16754.0,2878.0,17470830.0,1027.03,1042.79,6070.48
+General Team 20,Technical Support,8560,8431.0,1701.0,6923658.0,808.84,821.21,4070.35
+General Team 16,Billing & Accounts,2886,2835.0,508.0,1883425.0,652.61,664.35,3707.53
+Escalations Team 13,Billing & Accounts,2929,2877.0,680.0,1869482.0,638.27,649.8,2749.24
+Billing Team 25,Technical Support,8724,8585.0,1307.0,3288159.0,376.91,383.01,2515.81
+General Team 32,Platform Operations,16617,16389.0,2766.0,671995.0,40.44,41.0,242.95

@@ -1,0 +1,38 @@
+category_id,category_name,subcategory_name,product_area
+1,Login & Access,Password Reset,Identity Platform
+2,Login & Access,MFA Issue,Identity Platform
+3,Login & Access,SSO Failure,Identity Platform
+4,Login & Access,Account Lockout,Identity Platform
+5,Billing,Invoice Discrepancy,Finance Platform
+6,Billing,Payment Failure,Finance Platform
+7,Billing,Refund Request,Finance Platform
+8,Billing,Plan Upgrade Billing,Finance Platform
+9,Network & Connectivity,VPN Drop,Infra
+10,Network & Connectivity,Latency,Infra
+11,Network & Connectivity,DNS Resolution,Infra
+12,Network & Connectivity,Bandwidth Throttling,Infra
+13,Application Bug,UI Rendering,Core Application
+14,Application Bug,Data Sync Failure,Core Application
+15,Application Bug,Crash Report,Core Application
+16,Application Bug,API Error,Core Application
+17,Data & Reporting,Report Generation Failure,Analytics Platform
+18,Data & Reporting,Data Mismatch,Analytics Platform
+19,Data & Reporting,Export Timeout,Analytics Platform
+20,Data & Reporting,Dashboard Not Loading,Analytics Platform
+21,Onboarding,Account Setup,Customer Success
+22,Onboarding,Data Migration,Customer Success
+23,Onboarding,Integration Setup,Customer Success
+24,Onboarding,Training Request,Customer Success
+25,Security,Suspicious Activity,Security Platform
+26,Security,Phishing Report,Security Platform
+27,Security,Access Review,Security Platform
+28,Security,Compliance Query,Security Platform
+29,Hardware/Device,Device Not Syncing,Device Management
+30,Hardware/Device,Peripheral Failure,Device Management
+31,Hardware/Device,Firmware Update,Device Management
+32,Service Request,New Feature Request,Platform Operations
+33,Service Request,Configuration Change,Platform Operations
+34,Service Request,License Addition,Platform Operations
+35,General Inquiry,How-To Question,Customer Success
+36,General Inquiry,Documentation Request,Customer Success
+37,General Inquiry,Account Info,Customer Success

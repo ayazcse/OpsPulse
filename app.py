@@ -122,7 +122,7 @@ if page=="Executive Overview":
         st.subheader("Operational load by team")
         team=df.groupby("team_name").agg(tickets=("ticket_id","count"),breach_rate=("sla_breached","mean")).reset_index().sort_values("tickets",ascending=False).head(12)
         fig=px.bar(team.sort_values("tickets"),x="tickets",y="team_name",orientation="h",color="breach_rate",color_continuous_scale="Tealrose",template="plotly_dark")
-        fig.update_layout(height=390,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Tickets",yaxis_title="",coloraxis_showscale=False)
+        fig.update_layout(height=390,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Tickets",yaxis_title="",coloraxis_showscale=False)
         st.plotly_chart(fig,use_container_width=True)
     with b:
         st.subheader("Ticket mix by category")
@@ -137,18 +137,18 @@ elif page=="SLA & Risk":
         byteam=df.groupby("team_name").agg(tickets=("ticket_id","count"),breach_rate=("sla_breached","mean")).reset_index()
         byteam["Breach rate (%)"]=byteam.breach_rate*100
         fig=px.bar(byteam.sort_values("Breach rate (%)"),x="Breach rate (%)",y="team_name",orientation="h",color="Breach rate (%)",color_continuous_scale=["#3ac8d7","#e9a65c","#f06b78"],template="plotly_dark",hover_data=["tickets"])
-        fig.update_layout(height=500,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",yaxis_title="",coloraxis_showscale=False)
+        fig.update_layout(height=500,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",yaxis_title="",coloraxis_showscale=False)
         st.plotly_chart(fig,use_container_width=True)
     with right:
         st.markdown("#### Breach trend")
         monthly=df.assign(month=df.created_ts.dt.to_period("M").dt.to_timestamp()).groupby("month").sla_breached.mean().mul(100).reset_index(name="breach_pct")
         fig=px.line(monthly,x="month",y="breach_pct",markers=True,template="plotly_dark",color_discrete_sequence=["#f0ad66"])
-        fig.update_layout(height=260,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="",yaxis_title="Breach (%)")
+        fig.update_layout(height=260,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="",yaxis_title="Breach (%)")
         st.plotly_chart(fig,use_container_width=True)
         st.markdown("#### Risk by channel")
         ch=df.groupby("channel").sla_breached.mean().mul(100).sort_values(ascending=False).reset_index(name="breach_pct")
         fig=px.bar(ch,x="channel",y="breach_pct",template="plotly_dark",color_discrete_sequence=["#58c8d8"])
-        fig.update_layout(height=210,margin=dict(l=10,r:10,t:10,b:5),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="",yaxis_title="Breach (%)")
+        fig.update_layout(height=210,margin=dict(l=10,r=10,t=10,b=5),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="",yaxis_title="Breach (%)")
         st.plotly_chart(fig,use_container_width=True)
     st.subheader("Priority exposure")
     priority_table=df.groupby("priority_name").agg(Tickets=("ticket_id","count"),Breach_rate=("sla_breached",lambda s:f"{s.mean()*100:.1f}%"),Avg_resolution_hours=("resolution_hours","mean")).reset_index().rename(columns={"Breach_rate":"Breach rate","Avg_resolution_hours":"Avg resolution (hrs)"})
@@ -169,12 +169,12 @@ elif page=="Workforce Analytics":
         with a:
             w=work.groupby("team_name").tickets_assigned_during_day.sum().sort_values(ascending=False).head(12).reset_index()
             fig=px.bar(w,x="tickets_assigned_during_day",y="team_name",orientation="h",template="plotly_dark",color_discrete_sequence=["#59d1df"])
-            fig.update_layout(height=420,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Assigned tickets",yaxis_title="")
+            fig.update_layout(height=420,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Assigned tickets",yaxis_title="")
             st.plotly_chart(fig,use_container_width=True)
         with b:
             load=work.groupby("full_name").agg(assigned=("tickets_assigned_during_day","sum"),resolved=("tickets_resolved_during_day","sum"),hours=("hours_logged","mean")).sort_values("assigned",ascending=False).head(15).reset_index()
             fig=px.bar(load,x="assigned",y="full_name",orientation="h",template="plotly_dark",color="hours",color_continuous_scale="Tealrose",hover_data=["resolved","hours"])
-            fig.update_layout(height=420,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Assigned tickets",yaxis_title="",coloraxis_showscale=False)
+            fig.update_layout(height=420,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",xaxis_title="Assigned tickets",yaxis_title="",coloraxis_showscale=False)
             st.plotly_chart(fig,use_container_width=True)
         st.caption("Workload measures are aggregated from daily employee activity records; they are not a performance rating.")
     except Exception as e:
@@ -193,14 +193,14 @@ elif page=="Customer Experience":
             dist=scores.csat_score.value_counts().sort_index().reset_index()
             dist.columns=["Score","Responses"]
             fig=px.bar(dist,x="Score",y="Responses",text="Responses",template="plotly_dark",color="Score",color_continuous_scale="Tealrose")
-            fig.update_layout(height=350,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",coloraxis_showscale=False)
+            fig.update_layout(height=350,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",coloraxis_showscale=False)
             st.plotly_chart(fig,use_container_width=True)
         with r:
             merged=scores.merge(tickets[["ticket_id","resolution_hours","reopen_count","is_escalated"]],on="ticket_id",how="inner")
             merged["Resolution band"]=pd.cut(merged.resolution_hours,[-1,4,12,24,48,1e6],labels=["0–4h","4–12h","12–24h","24–48h","48h+"])
             band=merged.groupby("Resolution band",observed=True).csat_score.mean().reset_index()
             fig=px.line(band,x="Resolution band",y="csat_score",markers=True,template="plotly_dark",color_discrete_sequence=["#5bd2e2"])
-            fig.update_layout(height=350,margin=dict(l=10,r:10,t:20,b:10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",yaxis_title="Average CSAT",xaxis_title="")
+            fig.update_layout(height=350,margin=dict(l=10,r=10,t=20,b=10),paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",yaxis_title="Average CSAT",xaxis_title="")
             st.plotly_chart(fig,use_container_width=True)
     except Exception as e:
         st.error(f"Customer satisfaction data could not be loaded: {e}")
